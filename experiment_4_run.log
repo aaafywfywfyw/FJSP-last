@@ -1,0 +1,3045 @@
+Matplotlib created a temporary cache directory at /var/folders/c8/h6ypf4s913v1j5p5lj7xh8h80000gn/T/matplotlib-91qf3uvt because the default path (/Users/fengxin/.matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+2026-03-20 15:12:04.392 system_profiler[64713:2974262] XType: Using static font registry.
+Matplotlib is building the font cache; this may take a moment.
+[experiment_4] Running instance: DN01.txt
+job_num: 7
+machine_num: 8
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 5, 5, 6, 6, 6, 7, 7, 7]
+TmachinetimeÏ [[1, 16, 2, 16], [3, 32, 4, 32], [7, 24, 8, 24], [1, 40, 2, 40], [5, 20, 6, 20], [3, 36, 4, 36], [5, 24, 6, 24], [7, 16, 8, 16], [1, 30, 2, 30], [7, 28, 8, 28], [3, 36, 4, 36], [5, 20, 6, 20], [1, 30, 2, 30], [1, 16, 2, 16], [3, 32, 4, 32], [7, 24, 8, 24], [1, 40, 2, 40], [5, 20, 6, 20], [3, 36, 4, 36]]
+[experiment_4]   layout_candidate=0 best_Cmax=192.0
+[experiment_4]   layout_candidate=1 best_Cmax=196.0
+[experiment_4]   layout_candidate=2 best_Cmax=186.0
+[experiment_4]   layout_candidate=3 best_Cmax=180.0
+[experiment_4]   layout_candidate=4 best_Cmax=200.0
+[experiment_4]   layout_candidate=5 best_Cmax=174.0
+[experiment_4]   layout_candidate=6 best_Cmax=178.0
+[experiment_4]   layout_candidate=7 best_Cmax=176.0
+[experiment_4]   layout_candidate=8 best_Cmax=210.0
+[experiment_4]   layout_candidate=9 best_Cmax=194.0
+[experiment_4] Selected static FLP layout: best_Cmax=174.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 4.281858296582407
+超体积 (HV): 1.3156128
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 6.16873588438503
+超体积 (HV): 1.1386656
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 6.0702063898229515
+超体积 (HV): 1.0252224
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 17.299992540595802
+超体积 (HV): 1.3226111999999999
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 7.0997879593154
+超体积 (HV): 1.363392
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 23.284981768863656
+超体积 (HV): 1.3163040000000001
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 7.452386584308612
+超体积 (HV): 1.0596096
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 13.106726235357007
+超体积 (HV): 1.3199328000000001
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 9.171320281368686
+超体积 (HV): 1.102464
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 6.811010898917553
+超体积 (HV): 1.1340864
+[experiment_4] Running instance: DN02.txt
+job_num: 6
+machine_num: 8
+job [1, 1, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6]
+TmachinetimeÏ [[1, 20, 2, 20], [7, 36, 8, 36], [3, 20, 4, 20], [7, 36, 8, 36], [1, 20, 2, 20], [5, 40, 6, 40], [3, 20, 4, 20], [5, 30, 6, 30], [7, 24, 8, 24], [1, 20, 2, 20], [3, 30, 4, 30], [7, 24, 8, 24], [1, 20, 2, 20], [3, 30, 4, 30], [5, 24, 6, 24]]
+[experiment_4]   layout_candidate=0 best_Cmax=144.0
+[experiment_4]   layout_candidate=1 best_Cmax=142.0
+[experiment_4]   layout_candidate=2 best_Cmax=160.0
+[experiment_4]   layout_candidate=3 best_Cmax=142.0
+[experiment_4]   layout_candidate=4 best_Cmax=142.0
+[experiment_4]   layout_candidate=5 best_Cmax=140.0
+[experiment_4]   layout_candidate=6 best_Cmax=142.0
+[experiment_4]   layout_candidate=7 best_Cmax=154.0
+[experiment_4]   layout_candidate=8 best_Cmax=154.0
+[experiment_4]   layout_candidate=9 best_Cmax=154.0
+[experiment_4] Selected static FLP layout: best_Cmax=140.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 13.962853713156267
+超体积 (HV): 1.3199328000000001
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 9.387784076346659
+超体积 (HV): 1.1749536
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 4.301609375559216
+超体积 (HV): 1.0711872
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 10.498552491598605
+超体积 (HV): 1.296
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 5.695409792338655
+超体积 (HV): 1.2604896
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 4.85831731538582
+超体积 (HV): 1.1206943999999999
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 5.9228334865985515
+超体积 (HV): 0.9273311999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 6.748052666338198
+超体积 (HV): 1.1831616
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 11.776410832530274
+超体积 (HV): 1.3279679999999998
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 8.832277588766708
+超体积 (HV): 1.2840768
+[experiment_4] Running instance: DN03.txt
+job_num: 6
+machine_num: 8
+job [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6]
+TmachinetimeÏ [[1, 32, 2, 32], [5, 30, 6, 30], [3, 36, 4, 36], [7, 30, 8, 30], [1, 40, 2, 40], [3, 20, 4, 20], [5, 30, 6, 30], [7, 20, 8, 20], [1, 16, 2, 16], [3, 20, 4, 20], [5, 30, 6, 30], [7, 34, 8, 34], [3, 20, 4, 20], [5, 30, 6, 30], [7, 16, 8, 16], [1, 30, 2, 30]]
+[experiment_4]   layout_candidate=0 best_Cmax=154.0
+[experiment_4]   layout_candidate=1 best_Cmax=170.0
+[experiment_4]   layout_candidate=2 best_Cmax=166.0
+[experiment_4]   layout_candidate=3 best_Cmax=140.0
+[experiment_4]   layout_candidate=4 best_Cmax=152.0
+[experiment_4]   layout_candidate=5 best_Cmax=154.0
+[experiment_4]   layout_candidate=6 best_Cmax=156.0
+[experiment_4]   layout_candidate=7 best_Cmax=164.0
+[experiment_4]   layout_candidate=8 best_Cmax=160.0
+[experiment_4]   layout_candidate=9 best_Cmax=154.0
+[experiment_4] Selected static FLP layout: best_Cmax=140.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 5.321501138625684
+超体积 (HV): 1.1294208
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 8.98627404033919
+超体积 (HV): 1.3147488
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 6.146176166825344
+超体积 (HV): 1.1699424
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 4.7877115313042635
+超体积 (HV): 1.284336
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 7.426449196930989
+超体积 (HV): 1.2001824
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 5.738800218909729
+超体积 (HV): 0.9922176
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 6.104036867129854
+超体积 (HV): 1.2786336
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 10.348412262820474
+超体积 (HV): 1.2984191999999999
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 19.121580904235497
+超体积 (HV): 1.3014432
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 5.180384544039148
+超体积 (HV): 1.254096
+[experiment_4] Running instance: DN04.txt
+job_num: 5
+machine_num: 8
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5]
+TmachinetimeÏ [[7, 22, 8, 22], [1, 20, 2, 20], [3, 14, 4, 14], [5, 24, 6, 24], [3, 20, 4, 20], [7, 16, 8, 16], [3, 14, 4, 14], [5, 20, 6, 20], [1, 18, 2, 18], [5, 16, 6, 16], [3, 14, 4, 14], [7, 16, 8, 16], [1, 24, 2, 24], [3, 12, 4, 12], [1, 18, 2, 18], [3, 14, 4, 14], [7, 16, 8, 16], [3, 20, 4, 20], [5, 16, 6, 16]]
+[experiment_4]   layout_candidate=0 best_Cmax=148.0
+[experiment_4]   layout_candidate=1 best_Cmax=154.0
+[experiment_4]   layout_candidate=2 best_Cmax=162.0
+[experiment_4]   layout_candidate=3 best_Cmax=150.0
+[experiment_4]   layout_candidate=4 best_Cmax=158.0
+[experiment_4]   layout_candidate=5 best_Cmax=158.0
+[experiment_4]   layout_candidate=6 best_Cmax=156.0
+[experiment_4]   layout_candidate=7 best_Cmax=176.0
+[experiment_4]   layout_candidate=8 best_Cmax=162.0
+[experiment_4]   layout_candidate=9 best_Cmax=170.0
+[experiment_4] Selected static FLP layout: best_Cmax=148.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5319648
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 1.8026459074679353
+超体积 (HV): 1.2103776
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 3.5033289865969643
+超体积 (HV): 1.4604191999999998
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 6.050460766765716
+超体积 (HV): 1.4815007999999998
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 25.21694730269952
+超体积 (HV): 1.5453504
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 9.368225013319847
+超体积 (HV): 1.3330655999999999
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 18.714207448711846
+超体积 (HV): 0.8201952
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 6.293569558731039
+超体积 (HV): 1.0149408
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 19.938756861092823
+超体积 (HV): 1.2394944
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 14.019966667867452
+超体积 (HV): 1.2948768
+[experiment_4] Running instance: DN05.txt
+job_num: 5
+machine_num: 8
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 5, 5]
+TmachinetimeÏ [[1, 12, 2, 12], [3, 24, 4, 24], [7, 18, 8, 18], [1, 36, 2, 36], [5, 12, 6, 12], [3, 30, 4, 30], [5, 18, 6, 18], [7, 6, 8, 6], [1, 24, 2, 24], [7, 12, 8, 12], [3, 30, 4, 30], [5, 6, 6, 6], [1, 18, 2, 18]]
+[experiment_4]   layout_candidate=0 best_Cmax=106.0
+[experiment_4]   layout_candidate=1 best_Cmax=124.0
+[experiment_4]   layout_candidate=2 best_Cmax=108.0
+[experiment_4]   layout_candidate=3 best_Cmax=120.0
+[experiment_4]   layout_candidate=4 best_Cmax=120.0
+[experiment_4]   layout_candidate=5 best_Cmax=116.0
+[experiment_4]   layout_candidate=6 best_Cmax=120.0
+[experiment_4]   layout_candidate=7 best_Cmax=112.0
+[experiment_4]   layout_candidate=8 best_Cmax=122.0
+[experiment_4]   layout_candidate=9 best_Cmax=114.0
+[experiment_4] Selected static FLP layout: best_Cmax=106.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 6.994976926848945
+超体积 (HV): 1.4414112
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 2.8910442553876035
+超体积 (HV): 1.3822272
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 0.8665846795355905
+超体积 (HV): 0.8639136
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 7.954676141639634
+超体积 (HV): 1.3054176
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 3.2532338051169445
+超体积 (HV): 1.3187232
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 6.194480519336247
+超体积 (HV): 1.212624
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 4.91937919941945
+超体积 (HV): 0.7518528
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 3.573586147147213
+超体积 (HV): 0.9924768
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 3.1108241155195397
+超体积 (HV): 0.9358848
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 5.65931865126911
+超体积 (HV): 1.0599551999999999
+[experiment_4] Running instance: DN06.txt
+job_num: 6
+machine_num: 8
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6]
+TmachinetimeÏ [[1, 18, 2, 18], [3, 22, 4, 22], [7, 14, 8, 14], [1, 38, 2, 38], [3, 40, 4, 40], [7, 26, 8, 26], [3, 28, 4, 28], [5, 40, 6, 40], [7, 18, 8, 18], [3, 28, 4, 28], [5, 40, 6, 40], [7, 18, 8, 18], [1, 22, 2, 22], [5, 32, 6, 32], [7, 16, 8, 16], [1, 20, 2, 20], [5, 24, 6, 24], [7, 20, 8, 20]]
+[experiment_4]   layout_candidate=0 best_Cmax=172.0
+[experiment_4]   layout_candidate=1 best_Cmax=192.0
+[experiment_4]   layout_candidate=2 best_Cmax=196.0
+[experiment_4]   layout_candidate=3 best_Cmax=172.0
+[experiment_4]   layout_candidate=4 best_Cmax=188.0
+[experiment_4]   layout_candidate=5 best_Cmax=212.0
+[experiment_4]   layout_candidate=6 best_Cmax=184.0
+[experiment_4]   layout_candidate=7 best_Cmax=180.0
+[experiment_4]   layout_candidate=8 best_Cmax=170.0
+[experiment_4]   layout_candidate=9 best_Cmax=200.0
+[experiment_4] Selected static FLP layout: best_Cmax=170.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 4.5948260114850505
+超体积 (HV): 1.2665376
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 4.356346913520723
+超体积 (HV): 1.2473568
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 3.9926447866994357
+超体积 (HV): 1.0360224
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 4.151299778669447
+超体积 (HV): 1.1312351999999999
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 7.586707502061134
+超体积 (HV): 0.8141472
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 11.556265434085994
+超体积 (HV): 1.3683168
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 4.787876879512912
+超体积 (HV): 1.1226816000000002
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 7.829254638723526
+超体积 (HV): 1.2146112
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 5.710644242233013
+超体积 (HV): 1.4694048000000002
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 30.168616161342793
+超体积 (HV): 0.9558432
+[experiment_4] Running instance: DN07.txt
+job_num: 8
+machine_num: 8
+job [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8]
+TmachinetimeÏ [[1, 12, 2, 12], [7, 12, 8, 12], [3, 22, 4, 22], [7, 18, 8, 18], [3, 18, 4, 18], [7, 14, 8, 14], [5, 32, 6, 32], [7, 14, 8, 14], [1, 18, 2, 18], [5, 36, 6, 36], [3, 26, 4, 26], [5, 38, 6, 38], [7, 12, 8, 12], [1, 20, 2, 20], [3, 18, 4, 18], [5, 26, 6, 26], [1, 22, 2, 22], [3, 18, 4, 18], [7, 16, 8, 16]]
+[experiment_4]   layout_candidate=0 best_Cmax=166.0
+[experiment_4]   layout_candidate=1 best_Cmax=160.0
+[experiment_4]   layout_candidate=2 best_Cmax=156.0
+[experiment_4]   layout_candidate=3 best_Cmax=174.0
+[experiment_4]   layout_candidate=4 best_Cmax=148.0
+[experiment_4]   layout_candidate=5 best_Cmax=176.0
+[experiment_4]   layout_candidate=6 best_Cmax=158.0
+[experiment_4]   layout_candidate=7 best_Cmax=168.0
+[experiment_4]   layout_candidate=8 best_Cmax=158.0
+[experiment_4]   layout_candidate=9 best_Cmax=150.0
+[experiment_4] Selected static FLP layout: best_Cmax=148.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 9.267684544120844
+超体积 (HV): 1.185408
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 8.961453015470363
+超体积 (HV): 1.4691455999999998
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 2.5920269926384885
+超体积 (HV): 1.1208672
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 7.4456288245157705
+超体积 (HV): 1.3276223999999999
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 4.634719193740132
+超体积 (HV): 1.1827296
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 5.603633779445222
+超体积 (HV): 0.8310816
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 10.079580972348836
+超体积 (HV): 1.1713247999999998
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 5.546496471619341
+超体积 (HV): 1.1745215999999998
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 4.632639440574281
+超体积 (HV): 1.058832
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 4.818594799922283
+超体积 (HV): 1.1147328
+[experiment_4] Running instance: DN08.txt
+job_num: 6
+machine_num: 8
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6]
+TmachinetimeÏ [[3, 24, 4, 24], [5, 42, 6, 42], [7, 22, 8, 22], [3, 24, 4, 24], [5, 42, 6, 42], [7, 22, 8, 22], [3, 24, 4, 24], [5, 42, 6, 42], [7, 22, 8, 22], [3, 24, 4, 24], [5, 42, 6, 42], [7, 22, 8, 22], [1, 20, 2, 20], [3, 28, 4, 28], [5, 36, 6, 36], [7, 9, 8, 9], [1, 20, 2, 20], [3, 28, 4, 28], [5, 36, 6, 36], [7, 18, 8, 18]]
+[experiment_4]   layout_candidate=0 best_Cmax=224.0
+[experiment_4]   layout_candidate=1 best_Cmax=228.0
+[experiment_4]   layout_candidate=2 best_Cmax=225.0
+[experiment_4]   layout_candidate=3 best_Cmax=234.0
+[experiment_4]   layout_candidate=4 best_Cmax=240.0
+[experiment_4]   layout_candidate=5 best_Cmax=228.0
+[experiment_4]   layout_candidate=6 best_Cmax=250.0
+[experiment_4]   layout_candidate=7 best_Cmax=218.0
+[experiment_4]   layout_candidate=8 best_Cmax=216.0
+[experiment_4]   layout_candidate=9 best_Cmax=228.0
+[experiment_4] Selected static FLP layout: best_Cmax=216.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 7.64736415573387
+超体积 (HV): 1.4062464
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 6.3227233666176375
+超体积 (HV): 1.2067488
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 10.62928647015542
+超体积 (HV): 1.4650848
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 11.61948597539375
+超体积 (HV): 1.3125023999999998
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 7.204536349723714
+超体积 (HV): 1.4433120000000002
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 14.663096511612098
+超体积 (HV): 1.354752
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 8.397787708621566
+超体积 (HV): 1.1498112
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 14.009736093807811
+超体积 (HV): 1.1123136
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 11.476648515408067
+超体积 (HV): 1.3658112
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 13.880360301401646
+超体积 (HV): 1.2301632
+[experiment_4] Running instance: DN09.txt
+job_num: 5
+machine_num: 8
+job [1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 5]
+TmachinetimeÏ [[5, 18, 6, 18], [1, 24, 2, 24], [3, 18, 4, 18], [7, 12, 8, 12], [5, 32, 6, 32], [3, 22, 4, 22], [7, 18, 8, 18], [1, 42, 2, 42], [3, 36, 4, 36], [7, 14, 8, 14], [3, 40, 4, 40], [5, 44, 6, 44], [7, 22, 8, 22], [5, 28, 6, 28], [1, 32, 2, 32], [3, 26, 4, 26], [7, 18, 8, 18]]
+[experiment_4]   layout_candidate=0 best_Cmax=178.0
+[experiment_4]   layout_candidate=1 best_Cmax=176.0
+[experiment_4]   layout_candidate=2 best_Cmax=174.0
+[experiment_4]   layout_candidate=3 best_Cmax=182.0
+[experiment_4]   layout_candidate=4 best_Cmax=178.0
+[experiment_4]   layout_candidate=5 best_Cmax=186.0
+[experiment_4]   layout_candidate=6 best_Cmax=194.0
+[experiment_4]   layout_candidate=7 best_Cmax=184.0
+[experiment_4]   layout_candidate=8 best_Cmax=180.0
+[experiment_4]   layout_candidate=9 best_Cmax=194.0
+[experiment_4] Selected static FLP layout: best_Cmax=174.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 4.283797795766483
+超体积 (HV): 1.2516768
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 16.17212537488119
+超体积 (HV): 1.2434688
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 4.379869823582544
+超体积 (HV): 1.1765088
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 8.41577236020937
+超体积 (HV): 1.3608863999999998
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 6.132986146605322
+超体积 (HV): 1.1473056000000001
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 4.707803840035758
+超体积 (HV): 1.1727935999999999
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 9.418543256351207
+超体积 (HV): 1.3853376
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 3.1024676612651176
+超体积 (HV): 0.9105696000000001
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 8.251043658106951
+超体积 (HV): 1.5172704
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 5.834475943290705
+超体积 (HV): 0.8049024
+[experiment_4] Running instance: DN10.txt
+job_num: 6
+machine_num: 8
+job [1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 6]
+TmachinetimeÏ [[1, 22, 2, 22], [5, 38, 6, 38], [3, 32, 4, 32], [7, 26, 8, 26], [3, 42, 4, 42], [5, 32, 6, 32], [7, 28, 8, 28], [5, 16, 6, 16], [3, 20, 4, 20], [1, 28, 2, 28], [7, 18, 8, 18], [3, 26, 4, 26], [5, 40, 6, 40], [7, 20, 8, 20], [1, 18, 2, 18], [5, 32, 6, 32], [7, 36, 8, 36], [3, 38, 4, 38], [1, 42, 2, 42], [5, 22, 6, 22], [7, 30, 8, 30]]
+[experiment_4]   layout_candidate=0 best_Cmax=240.0
+[experiment_4]   layout_candidate=1 best_Cmax=228.0
+[experiment_4]   layout_candidate=2 best_Cmax=216.0
+[experiment_4]   layout_candidate=3 best_Cmax=236.0
+[experiment_4]   layout_candidate=4 best_Cmax=246.0
+[experiment_4]   layout_candidate=5 best_Cmax=232.0
+[experiment_4]   layout_candidate=6 best_Cmax=254.0
+[experiment_4]   layout_candidate=7 best_Cmax=242.0
+[experiment_4]   layout_candidate=8 best_Cmax=214.0
+[experiment_4]   layout_candidate=9 best_Cmax=236.0
+[experiment_4] Selected static FLP layout: best_Cmax=214.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 4.901253482201135
+超体积 (HV): 1.31328
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 13.494857929272431
+超体积 (HV): 1.4879807999999999
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 13.48500218367942
+超体积 (HV): 1.3261535999999998
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 23.320346228751163
+超体积 (HV): 1.4069376
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 5.489202427539803
+超体积 (HV): 1.2197951999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 9.484608690129129
+超体积 (HV): 1.2669696
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 4.2495627681359185
+超体积 (HV): 0.9710496
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 5.8685699722406754
+超体积 (HV): 1.0468224
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 12.23054604166009
+超体积 (HV): 1.335744
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 12.080658643649512
+超体积 (HV): 1.3528512000000001
+[experiment_4] Running instance: Fattahi01.txt
+job_num: 2
+machine_num: 2
+job [1, 1, 2, 2]
+TmachinetimeÏ [[1, 25, 2, 37], [1, 32, 2, 24], [1, 45, 2, 65], [1, 21, 2, 65]]
+[experiment_4]   layout_candidate=0 best_Cmax=90.0
+[experiment_4]   layout_candidate=1 best_Cmax=82.0
+[experiment_4]   layout_candidate=2 best_Cmax=90.0
+[experiment_4]   layout_candidate=3 best_Cmax=90.0
+[experiment_4]   layout_candidate=4 best_Cmax=90.0
+[experiment_4]   layout_candidate=5 best_Cmax=90.0
+[experiment_4]   layout_candidate=6 best_Cmax=90.0
+[experiment_4]   layout_candidate=7 best_Cmax=90.0
+[experiment_4]   layout_candidate=8 best_Cmax=90.0
+[experiment_4]   layout_candidate=9 best_Cmax=90.0
+[experiment_4] Selected static FLP layout: best_Cmax=82.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4] Running instance: Fattahi02.txt
+job_num: 2
+machine_num: 2
+job [1, 1, 2, 2]
+TmachinetimeÏ [[1, 43], [1, 64, 2, 71], [1, 21, 2, 35], [2, 43]]
+[experiment_4]   layout_candidate=0 best_Cmax=123.0
+[experiment_4]   layout_candidate=1 best_Cmax=123.0
+[experiment_4]   layout_candidate=2 best_Cmax=131.0
+[experiment_4]   layout_candidate=3 best_Cmax=131.0
+[experiment_4]   layout_candidate=4 best_Cmax=123.0
+[experiment_4]   layout_candidate=5 best_Cmax=123.0
+[experiment_4]   layout_candidate=6 best_Cmax=131.0
+[experiment_4]   layout_candidate=7 best_Cmax=131.0
+[experiment_4]   layout_candidate=8 best_Cmax=131.0
+[experiment_4]   layout_candidate=9 best_Cmax=131.0
+[experiment_4] Selected static FLP layout: best_Cmax=123.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 5
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 3
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 3
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4] Running instance: Fattahi03.txt
+job_num: 3
+machine_num: 2
+job [1, 1, 2, 2, 3, 3]
+TmachinetimeÏ [[1, 43], [1, 87, 2, 95], [1, 63, 2, 53], [2, 73], [1, 125, 2, 135], [1, 43, 2, 61]]
+[experiment_4]   layout_candidate=0 best_Cmax=252.0
+[experiment_4]   layout_candidate=1 best_Cmax=251.0
+[experiment_4]   layout_candidate=2 best_Cmax=244.0
+[experiment_4]   layout_candidate=3 best_Cmax=244.0
+[experiment_4]   layout_candidate=4 best_Cmax=253.0
+[experiment_4]   layout_candidate=5 best_Cmax=277.0
+[experiment_4]   layout_candidate=6 best_Cmax=244.0
+[experiment_4]   layout_candidate=7 best_Cmax=252.0
+[experiment_4]   layout_candidate=8 best_Cmax=248.0
+[experiment_4]   layout_candidate=9 best_Cmax=244.0
+[experiment_4] Selected static FLP layout: best_Cmax=244.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 30.865200766152256
+超体积 (HV): 1.12104
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4] Running instance: Fattahi04.txt
+job_num: 3
+machine_num: 2
+job [1, 1, 2, 2, 3, 3]
+TmachinetimeÏ [[1, 54, 2, 63], [1, 87, 2, 95], [2, 120], [2, 152], [1, 125, 2, 135], [1, 143, 2, 124]]
+[experiment_4]   layout_candidate=0 best_Cmax=363.0
+[experiment_4]   layout_candidate=1 best_Cmax=367.0
+[experiment_4]   layout_candidate=2 best_Cmax=385.0
+[experiment_4]   layout_candidate=3 best_Cmax=379.0
+[experiment_4]   layout_candidate=4 best_Cmax=391.0
+[experiment_4]   layout_candidate=5 best_Cmax=383.0
+[experiment_4]   layout_candidate=6 best_Cmax=375.0
+[experiment_4]   layout_candidate=7 best_Cmax=363.0
+[experiment_4]   layout_candidate=8 best_Cmax=379.0
+[experiment_4]   layout_candidate=9 best_Cmax=367.0
+[experiment_4] Selected static FLP layout: best_Cmax=363.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4] Running instance: Fattahi05.txt
+job_num: 3
+machine_num: 2
+job [1, 1, 2, 2, 3, 3]
+TmachinetimeÏ [[1, 43, 2, 36], [1, 64, 2, 71], [1, 34, 2, 53], [1, 36, 2, 21], [1, 21, 2, 35], [1, 43, 2, 37]]
+[experiment_4]   layout_candidate=0 best_Cmax=147.0
+[experiment_4]   layout_candidate=1 best_Cmax=138.0
+[experiment_4]   layout_candidate=2 best_Cmax=142.0
+[experiment_4]   layout_candidate=3 best_Cmax=138.0
+[experiment_4]   layout_candidate=4 best_Cmax=147.0
+[experiment_4]   layout_candidate=5 best_Cmax=147.0
+[experiment_4]   layout_candidate=6 best_Cmax=147.0
+[experiment_4]   layout_candidate=7 best_Cmax=150.0
+[experiment_4]   layout_candidate=8 best_Cmax=147.0
+[experiment_4]   layout_candidate=9 best_Cmax=144.0
+[experiment_4] Selected static FLP layout: best_Cmax=138.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 51.620948086180874
+超体积 (HV): 1.0516608
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 51.620948086180874
+超体积 (HV): 1.0516608
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 51.620948086180874
+超体积 (HV): 1.0516608
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 51.620948086180874
+超体积 (HV): 1.0516608
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 51.620948086180874
+超体积 (HV): 1.0516608
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4] Running instance: Fattahi06.txt
+job_num: 3
+machine_num: 3
+job [1, 1, 1, 2, 2, 2, 3, 3, 3]
+TmachinetimeÏ [[1, 17], [1, 40, 2, 130], [2, 50, 3, 60], [1, 30], [1, 150, 2, 160], [3, 70], [1, 50, 2, 60], [2, 170, 3, 180], [2, 90, 3, 100]]
+[experiment_4]   layout_candidate=0 best_Cmax=354.0
+[experiment_4]   layout_candidate=1 best_Cmax=358.0
+[experiment_4]   layout_candidate=2 best_Cmax=339.0
+[experiment_4]   layout_candidate=3 best_Cmax=339.0
+[experiment_4]   layout_candidate=4 best_Cmax=343.0
+[experiment_4]   layout_candidate=5 best_Cmax=383.0
+[experiment_4]   layout_candidate=6 best_Cmax=348.0
+[experiment_4]   layout_candidate=7 best_Cmax=339.0
+[experiment_4]   layout_candidate=8 best_Cmax=344.0
+[experiment_4]   layout_candidate=9 best_Cmax=350.0
+[experiment_4] Selected static FLP layout: best_Cmax=339.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 2
+间距 (SP): 0.0
+超体积 (HV): 1.728
+[experiment_4] Running instance: Fattahi07.txt
+job_num: 3
+machine_num: 5
+job [1, 1, 1, 2, 2, 2, 3, 3, 3]
+TmachinetimeÏ [[1, 117, 2, 125], [4, 140, 2, 130], [4, 150, 5, 160], [1, 214, 3, 150], [3, 55, 2, 66], [5, 78, 3, 65], [1, 87, 2, 62], [4, 70, 3, 80], [4, 190, 5, 100]]
+[experiment_4]   layout_candidate=0 best_Cmax=431.0
+[experiment_4]   layout_candidate=1 best_Cmax=434.0
+[experiment_4]   layout_candidate=2 best_Cmax=453.0
+[experiment_4]   layout_candidate=3 best_Cmax=437.0
+[experiment_4]   layout_candidate=4 best_Cmax=431.0
+[experiment_4]   layout_candidate=5 best_Cmax=429.0
+[experiment_4]   layout_candidate=6 best_Cmax=445.0
+[experiment_4]   layout_candidate=7 best_Cmax=429.0
+[experiment_4]   layout_candidate=8 best_Cmax=436.0
+[experiment_4]   layout_candidate=9 best_Cmax=429.0
+[experiment_4] Selected static FLP layout: best_Cmax=429.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 31.606299040098147
+超体积 (HV): 1.188864
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 23.457561544744305
+超体积 (HV): 1.1723616
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 40.84847078656599
+超体积 (HV): 1.2184127999999999
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 27.079776142475716
+超体积 (HV): 1.1689056
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 30.427967818855592
+超体积 (HV): 1.2196224
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 25.243930751095558
+超体积 (HV): 0.6979392
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 3
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4] Running instance: Fattahi08.txt
+job_num: 3
+machine_num: 4
+job [1, 1, 1, 2, 2, 2, 3, 3, 3]
+TmachinetimeÏ [[1, 17, 2, 25], [4, 40, 2, 30], [4, 150, 3, 160], [1, 30, 3, 50], [4, 55, 2, 66], [4, 78, 3, 65], [1, 56, 2, 62], [2, 70, 3, 80], [4, 90, 3, 100]]
+[experiment_4]   layout_candidate=0 best_Cmax=301.0
+[experiment_4]   layout_candidate=1 best_Cmax=286.0
+[experiment_4]   layout_candidate=2 best_Cmax=292.0
+[experiment_4]   layout_candidate=3 best_Cmax=301.0
+[experiment_4]   layout_candidate=4 best_Cmax=272.0
+[experiment_4]   layout_candidate=5 best_Cmax=303.0
+[experiment_4]   layout_candidate=6 best_Cmax=277.0
+[experiment_4]   layout_candidate=7 best_Cmax=301.0
+[experiment_4]   layout_candidate=8 best_Cmax=284.0
+[experiment_4]   layout_candidate=9 best_Cmax=286.0
+[experiment_4] Selected static FLP layout: best_Cmax=272.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 4.174402686734001
+超体积 (HV): 0.7928063999999999
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 1.4854669816065849
+超体积 (HV): 0.7969536
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 8.665820404949164
+超体积 (HV): 1.0332576
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 1.312722052429935
+超体积 (HV): 0.6352992
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 16.86374615297471
+超体积 (HV): 1.0832832000000001
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 10.83674330791545
+超体积 (HV): 1.31976
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 5.9273022548784144
+超体积 (HV): 0.851904
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 6.515119446869178
+超体积 (HV): 1.3808448
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 2.0284789588058043
+超体积 (HV): 1.3954464
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 9.535946959938155
+超体积 (HV): 1.2445055999999999
+[experiment_4] Running instance: Fattahi09.txt
+job_num: 3
+machine_num: 3
+job [1, 1, 1, 2, 2, 2, 3, 3, 3]
+TmachinetimeÏ [[1, 17, 2, 25], [1, 40, 2, 30], [2, 50, 3, 60], [1, 30, 3, 50], [1, 50, 2, 60], [2, 70, 3, 60], [1, 50, 2, 60], [2, 70, 3, 80], [2, 90, 3, 100]]
+[experiment_4]   layout_candidate=0 best_Cmax=246.0
+[experiment_4]   layout_candidate=1 best_Cmax=264.0
+[experiment_4]   layout_candidate=2 best_Cmax=246.0
+[experiment_4]   layout_candidate=3 best_Cmax=246.0
+[experiment_4]   layout_candidate=4 best_Cmax=236.0
+[experiment_4]   layout_candidate=5 best_Cmax=244.0
+[experiment_4]   layout_candidate=6 best_Cmax=228.0
+[experiment_4]   layout_candidate=7 best_Cmax=264.0
+[experiment_4]   layout_candidate=8 best_Cmax=251.0
+[experiment_4]   layout_candidate=9 best_Cmax=274.0
+[experiment_4] Selected static FLP layout: best_Cmax=228.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 42.368647931717
+超体积 (HV): 1.0896768000000001
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 46.42736514809971
+超体积 (HV): 1.1052288
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 39.46616928987315
+超体积 (HV): 1.0695456
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 45.680432839351965
+超体积 (HV): 1.1172384
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 4
+间距 (SP): 0.0
+超体积 (HV): 0.5265216
+[experiment_4] Running instance: Fattahi10.txt
+job_num: 4
+machine_num: 5
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4]
+TmachinetimeÏ [[1, 147], [4, 140, 2, 130], [4, 150, 5, 160], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178], [1, 87, 2, 62], [3, 180], [4, 190, 5, 100], [1, 87, 2, 65], [5, 173], [4, 145, 3, 136]]
+[experiment_4]   layout_candidate=0 best_Cmax=561.0
+[experiment_4]   layout_candidate=1 best_Cmax=623.0
+[experiment_4]   layout_candidate=2 best_Cmax=606.0
+[experiment_4]   layout_candidate=3 best_Cmax=590.0
+[experiment_4]   layout_candidate=4 best_Cmax=590.0
+[experiment_4]   layout_candidate=5 best_Cmax=572.0
+[experiment_4]   layout_candidate=6 best_Cmax=566.0
+[experiment_4]   layout_candidate=7 best_Cmax=643.0
+[experiment_4]   layout_candidate=8 best_Cmax=577.0
+[experiment_4]   layout_candidate=9 best_Cmax=618.0
+[experiment_4] Selected static FLP layout: best_Cmax=561.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 41.327505813806034
+超体积 (HV): 1.299888
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 37.24538171444038
+超体积 (HV): 1.2983327999999998
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 29.270940468456846
+超体积 (HV): 1.2810527999999999
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 36.56579352998533
+超体积 (HV): 1.256256
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 35.08371907605823
+超体积 (HV): 1.2416544
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 12.58723422175715
+超体积 (HV): 1.3462848
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 11.848718941902115
+超体积 (HV): 1.3595039999999998
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 39.805338808413616
+超体积 (HV): 1.3144032
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 16.168734524050294
+超体积 (HV): 1.430352
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 149.42607153159963
+超体积 (HV): 1.5924384
+[experiment_4] Running instance: Fattahi11.txt
+job_num: 5
+machine_num: 6
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5]
+TmachinetimeÏ [[1, 147, 2, 123, 3, 145], [4, 140, 2, 130], [4, 150, 5, 160], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95], [1, 87, 2, 62], [3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [3, 86, 4, 65, 5, 47], [5, 110, 6, 85]]
+[experiment_4]   layout_candidate=0 best_Cmax=641.0
+[experiment_4]   layout_candidate=1 best_Cmax=615.0
+[experiment_4]   layout_candidate=2 best_Cmax=587.0
+[experiment_4]   layout_candidate=3 best_Cmax=611.0
+[experiment_4]   layout_candidate=4 best_Cmax=634.0
+[experiment_4]   layout_candidate=5 best_Cmax=602.0
+[experiment_4]   layout_candidate=6 best_Cmax=631.0
+[experiment_4]   layout_candidate=7 best_Cmax=578.0
+[experiment_4]   layout_candidate=8 best_Cmax=582.0
+[experiment_4]   layout_candidate=9 best_Cmax=577.0
+[experiment_4] Selected static FLP layout: best_Cmax=577.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 21.653336057552995
+超体积 (HV): 1.0314432
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 24.079849403434256
+超体积 (HV): 1.2607488
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 24.20957031323903
+超体积 (HV): 1.213056
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 13.677290671312388
+超体积 (HV): 1.1994912
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 11.042706725690387
+超体积 (HV): 1.1428128
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 82.3754839129306
+超体积 (HV): 1.479168
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 13.708310257055963
+超体积 (HV): 0.6869664
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 35.227827967958106
+超体积 (HV): 1.5520032
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 19.508559917344538
+超体积 (HV): 1.4874624
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 3.5721888431556716
+超体积 (HV): 1.2698208
+[experiment_4] Running instance: Fattahi12.txt
+job_num: 5
+machine_num: 7
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5]
+TmachinetimeÏ [[1, 147, 2, 123, 3, 145], [4, 140, 2, 130, 1, 123], [4, 150, 5, 160, 7, 200], [1, 214, 3, 150], [3, 87, 2, 66, 4, 99], [5, 178, 6, 95, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [3, 86, 4, 65, 5, 47], [5, 110, 6, 85]]
+[experiment_4]   layout_candidate=0 best_Cmax=605.0
+[experiment_4]   layout_candidate=1 best_Cmax=572.0
+[experiment_4]   layout_candidate=2 best_Cmax=636.0
+[experiment_4]   layout_candidate=3 best_Cmax=616.0
+[experiment_4]   layout_candidate=4 best_Cmax=539.0
+[experiment_4]   layout_candidate=5 best_Cmax=564.0
+[experiment_4]   layout_candidate=6 best_Cmax=593.0
+[experiment_4]   layout_candidate=7 best_Cmax=548.0
+[experiment_4]   layout_candidate=8 best_Cmax=555.0
+[experiment_4]   layout_candidate=9 best_Cmax=582.0
+[experiment_4] Selected static FLP layout: best_Cmax=539.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 69.61900054416583
+超体积 (HV): 1.4103936000000001
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 38.33390539973108
+超体积 (HV): 0.7726752
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 13.196095110373237
+超体积 (HV): 1.0479456
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 55.421407500204744
+超体积 (HV): 1.2655872000000001
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 90.25171032658012
+超体积 (HV): 1.3156128
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 21.61639215362497
+超体积 (HV): 1.3388544
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 17.518205790917833
+超体积 (HV): 1.0943424
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 27
+间距 (SP): 22.792333751697058
+超体积 (HV): 1.3201056
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 9.926084293434567
+超体积 (HV): 1.07136
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 74.16009575639089
+超体积 (HV): 1.4198112
+[experiment_4] Running instance: Fattahi13.txt
+job_num: 6
+machine_num: 7
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6]
+TmachinetimeÏ [[1, 147, 2, 123, 3, 145], [4, 140, 2, 130, 1, 123], [4, 150, 5, 160, 7, 200], [1, 214, 3, 150], [3, 87, 2, 66, 4, 99], [5, 178, 6, 95, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [3, 86, 4, 65, 5, 47], [5, 110, 6, 85], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180]]
+[experiment_4]   layout_candidate=0 best_Cmax=746.0
+[experiment_4]   layout_candidate=1 best_Cmax=726.0
+[experiment_4]   layout_candidate=2 best_Cmax=664.0
+[experiment_4]   layout_candidate=3 best_Cmax=749.0
+[experiment_4]   layout_candidate=4 best_Cmax=679.0
+[experiment_4]   layout_candidate=5 best_Cmax=632.0
+[experiment_4]   layout_candidate=6 best_Cmax=722.0
+[experiment_4]   layout_candidate=7 best_Cmax=673.0
+[experiment_4]   layout_candidate=8 best_Cmax=619.0
+[experiment_4]   layout_candidate=9 best_Cmax=741.0
+[experiment_4] Selected static FLP layout: best_Cmax=619.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 20.623888971063995
+超体积 (HV): 1.210032
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 13.188154836573782
+超体积 (HV): 1.2399264
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 62.52502045673537
+超体积 (HV): 1.2913344
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 21.904207546991337
+超体积 (HV): 1.0492416
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 34.2688509934117
+超体积 (HV): 1.0093248
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 38.459372688211715
+超体积 (HV): 1.2084768000000001
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 138.49623480942432
+超体积 (HV): 1.4142816
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 40.93217290335917
+超体积 (HV): 1.2110687999999998
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 22.272941136530655
+超体积 (HV): 1.1541312000000001
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 98.13371490166702
+超体积 (HV): 1.2999744
+[experiment_4] Running instance: Fattahi14.txt
+job_num: 7
+machine_num: 7
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7]
+TmachinetimeÏ [[1, 247, 2, 223], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [1, 214, 3, 150], [3, 87, 2, 66, 4, 99], [5, 178, 6, 95, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [3, 145, 2, 210, 1, 157], [3, 124, 4, 168, 5, 154], [5, 145, 6, 165, 7, 178]]
+[experiment_4]   layout_candidate=0 best_Cmax=805.0
+[experiment_4]   layout_candidate=1 best_Cmax=1002.0
+[experiment_4]   layout_candidate=2 best_Cmax=782.0
+[experiment_4]   layout_candidate=3 best_Cmax=980.0
+[experiment_4]   layout_candidate=4 best_Cmax=869.0
+[experiment_4]   layout_candidate=5 best_Cmax=858.0
+[experiment_4]   layout_candidate=6 best_Cmax=774.0
+[experiment_4]   layout_candidate=7 best_Cmax=930.0
+[experiment_4]   layout_candidate=8 best_Cmax=911.0
+[experiment_4]   layout_candidate=9 best_Cmax=879.0
+[experiment_4] Selected static FLP layout: best_Cmax=774.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 22.151672419562786
+超体积 (HV): 1.5238368
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 86.01789416372273
+超体积 (HV): 1.4433120000000002
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 27
+间距 (SP): 42.59666498628681
+超体积 (HV): 1.3074048
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 68.78258107434877
+超体积 (HV): 1.4226624
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 84.88676706135021
+超体积 (HV): 1.27656
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 55.440503291306584
+超体积 (HV): 1.1893824
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 53.18586122913364
+超体积 (HV): 1.3202784
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 36.51356221872271
+超体积 (HV): 1.3722048
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 16.856164120769286
+超体积 (HV): 1.1066976
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 29.53927016086519
+超体积 (HV): 1.2527135999999999
+[experiment_4] Running instance: Fattahi15.txt
+job_num: 7
+machine_num: 7
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7]
+TmachinetimeÏ [[1, 247, 2, 223, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178]]
+[experiment_4]   layout_candidate=0 best_Cmax=887.0
+[experiment_4]   layout_candidate=1 best_Cmax=784.0
+[experiment_4]   layout_candidate=2 best_Cmax=803.0
+[experiment_4]   layout_candidate=3 best_Cmax=779.0
+[experiment_4]   layout_candidate=4 best_Cmax=855.0
+[experiment_4]   layout_candidate=5 best_Cmax=811.0
+[experiment_4]   layout_candidate=6 best_Cmax=834.0
+[experiment_4]   layout_candidate=7 best_Cmax=878.0
+[experiment_4]   layout_candidate=8 best_Cmax=863.0
+[experiment_4]   layout_candidate=9 best_Cmax=904.0
+[experiment_4] Selected static FLP layout: best_Cmax=779.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 30
+间距 (SP): 49.69541582864297
+超体积 (HV): 1.259712
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 16.24580589169711
+超体积 (HV): 1.2607488
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 11.692418907929863
+超体积 (HV): 1.0885536
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 193.18204710071836
+超体积 (HV): 1.4563584
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 50.05589575806361
+超体积 (HV): 1.213056
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 30.624461513435143
+超体积 (HV): 1.3108608000000002
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 32.69319717986806
+超体积 (HV): 1.0558079999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 28.204302982085245
+超体积 (HV): 1.3473216
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 35.72054693859879
+超体积 (HV): 1.1550816
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 27
+间距 (SP): 28.070414343975987
+超体积 (HV): 1.081296
+[experiment_4] Running instance: Fattahi16.txt
+job_num: 8
+machine_num: 7
+job [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8]
+TmachinetimeÏ [[1, 247, 2, 223, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178]]
+[experiment_4]   layout_candidate=0 best_Cmax=927.0
+[experiment_4]   layout_candidate=1 best_Cmax=961.0
+[experiment_4]   layout_candidate=2 best_Cmax=897.0
+[experiment_4]   layout_candidate=3 best_Cmax=982.0
+[experiment_4]   layout_candidate=4 best_Cmax=985.0
+[experiment_4]   layout_candidate=5 best_Cmax=934.0
+[experiment_4]   layout_candidate=6 best_Cmax=1014.0
+[experiment_4]   layout_candidate=7 best_Cmax=905.0
+[experiment_4]   layout_candidate=8 best_Cmax=999.0
+[experiment_4]   layout_candidate=9 best_Cmax=953.0
+[experiment_4] Selected static FLP layout: best_Cmax=897.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 25
+间距 (SP): 26.905948702902766
+超体积 (HV): 1.3261535999999998
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 28
+间距 (SP): 40.66836472007529
+超体积 (HV): 1.2883968000000001
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 36.65407943247889
+超体积 (HV): 1.1429856
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 103.67975703811801
+超体积 (HV): 1.3229567999999998
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 40.51259933146288
+超体积 (HV): 1.2285215999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 64.83533200370523
+超体积 (HV): 1.2636863999999999
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 37.44512521160038
+超体积 (HV): 1.2070944
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 42.70294475358588
+超体积 (HV): 1.2616128
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 41.56367810877821
+超体积 (HV): 1.2877919999999998
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 50.6513935996978
+超体积 (HV): 1.3760064
+[experiment_4] Running instance: Fattahi17.txt
+job_num: 8
+machine_num: 7
+job [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8]
+TmachinetimeÏ [[1, 247, 2, 223, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [7, 210, 6, 145], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [5, 120, 7, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [6, 170, 7, 165], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [5, 250, 6, 170], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [4, 165, 6, 180], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [4, 120, 7, 50], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178], [7, 230, 5, 140], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 6, 150]]
+[experiment_4]   layout_candidate=0 best_Cmax=1405.0
+[experiment_4]   layout_candidate=1 best_Cmax=1582.0
+[experiment_4]   layout_candidate=2 best_Cmax=1521.0
+[experiment_4]   layout_candidate=3 best_Cmax=1481.0
+[experiment_4]   layout_candidate=4 best_Cmax=1420.0
+[experiment_4]   layout_candidate=5 best_Cmax=1367.0
+[experiment_4]   layout_candidate=6 best_Cmax=1593.0
+[experiment_4]   layout_candidate=7 best_Cmax=1264.0
+[experiment_4]   layout_candidate=8 best_Cmax=1500.0
+[experiment_4]   layout_candidate=9 best_Cmax=1507.0
+[experiment_4] Selected static FLP layout: best_Cmax=1264.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 36.29752630329706
+超体积 (HV): 1.2179807999999999
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 61.16542996845761
+超体积 (HV): 1.3562208
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 31.533799691659915
+超体积 (HV): 1.2524544
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 52.30884968366546
+超体积 (HV): 1.3630464
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 44.618576425859345
+超体积 (HV): 1.2515904
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 28.8010135927566
+超体积 (HV): 1.3290048
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 30.355275768993923
+超体积 (HV): 1.3013568
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 65.70358902611459
+超体积 (HV): 1.3109472
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 88.60438912708914
+超体积 (HV): 1.3919904
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 30.833787246322004
+超体积 (HV): 1.2128831999999998
+[experiment_4] Running instance: Fattahi18.txt
+job_num: 9
+machine_num: 8
+job [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9]
+TmachinetimeÏ [[1, 247, 2, 123, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [7, 210, 8, 145], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [5, 120, 8, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [6, 170, 8, 165], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [5, 250, 6, 170], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [8, 165, 6, 180], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [4, 120, 7, 50], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178], [8, 230, 5, 140], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 8, 150], [2, 150, 3, 150], [3, 180, 4, 220], [5, 40, 7, 50], [6, 150, 8, 170]]
+[experiment_4]   layout_candidate=0 best_Cmax=1503.0
+[experiment_4]   layout_candidate=1 best_Cmax=1478.0
+[experiment_4]   layout_candidate=2 best_Cmax=1530.0
+[experiment_4]   layout_candidate=3 best_Cmax=1465.0
+[experiment_4]   layout_candidate=4 best_Cmax=1494.0
+[experiment_4]   layout_candidate=5 best_Cmax=1516.0
+[experiment_4]   layout_candidate=6 best_Cmax=1495.0
+[experiment_4]   layout_candidate=7 best_Cmax=1576.0
+[experiment_4]   layout_candidate=8 best_Cmax=1565.0
+[experiment_4]   layout_candidate=9 best_Cmax=1379.0
+[experiment_4] Selected static FLP layout: best_Cmax=1379.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 87.72121300269083
+超体积 (HV): 1.2115007999999998
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 25.177600931561628
+超体积 (HV): 0.9675071999999999
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 90.51776533121537
+超体积 (HV): 1.2209184
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 47.72607104839478
+超体积 (HV): 1.2960864
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 81.29439097188762
+超体积 (HV): 1.368576
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 113.92082161343032
+超体积 (HV): 1.3118976
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 50.32685737323423
+超体积 (HV): 1.1349504000000001
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 66.49307141674106
+超体积 (HV): 1.3713408
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 71.64997834457793
+超体积 (HV): 1.3931136
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 27
+间距 (SP): 30.503393349976935
+超体积 (HV): 1.0456128
+[experiment_4] Running instance: Fattahi19.txt
+job_num: 11
+machine_num: 8
+job [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11]
+TmachinetimeÏ [[1, 247, 2, 123, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [7, 210, 8, 145], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [5, 120, 8, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [6, 170, 8, 165], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [5, 250, 6, 170], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [8, 165, 6, 180], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [4, 120, 7, 50], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178], [8, 230, 5, 140], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 8, 150], [2, 150, 3, 150], [3, 180, 4, 220], [5, 40, 7, 50], [6, 150, 8, 170], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 8, 150], [2, 150, 3, 150], [3, 180, 4, 220], [5, 40, 7, 50], [6, 150, 8, 170]]
+[experiment_4]   layout_candidate=0 best_Cmax=1761.0
+[experiment_4]   layout_candidate=1 best_Cmax=1854.0
+[experiment_4]   layout_candidate=2 best_Cmax=1879.0
+[experiment_4]   layout_candidate=3 best_Cmax=1758.0
+[experiment_4]   layout_candidate=4 best_Cmax=1831.0
+[experiment_4]   layout_candidate=5 best_Cmax=1781.0
+[experiment_4]   layout_candidate=6 best_Cmax=1705.0
+[experiment_4]   layout_candidate=7 best_Cmax=1714.0
+[experiment_4]   layout_candidate=8 best_Cmax=1737.0
+[experiment_4]   layout_candidate=9 best_Cmax=1771.0
+[experiment_4] Selected static FLP layout: best_Cmax=1705.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 31
+间距 (SP): 64.96267992093303
+超体积 (HV): 1.0517472
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 66.82863102799172
+超体积 (HV): 1.264464
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 45.631903080923756
+超体积 (HV): 1.2323232
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 45.710885661750574
+超体积 (HV): 1.1617344
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 42.26167571088258
+超体积 (HV): 1.1778047999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 28
+间距 (SP): 46.351137415672675
+超体积 (HV): 1.2451104
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 72.67770114598355
+超体积 (HV): 1.2300768
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 70.93496410725473
+超体积 (HV): 1.1377152
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 59.822349550646955
+超体积 (HV): 1.234656
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 33.42587279858542
+超体积 (HV): 1.1257055999999999
+[experiment_4] Running instance: Fattahi20.txt
+job_num: 12
+machine_num: 8
+job [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12]
+TmachinetimeÏ [[1, 247, 2, 223, 3, 100], [4, 140, 2, 130, 7, 123], [4, 150, 5, 160, 7, 200], [7, 210, 8, 145], [1, 214, 3, 150], [3, 87, 2, 66], [5, 178, 6, 95, 7, 150], [5, 120, 8, 150], [1, 87, 2, 62], [7, 145, 3, 180, 4, 105], [4, 190, 5, 100, 6, 153], [6, 170, 8, 165], [1, 87, 2, 65], [3, 250, 5, 173], [4, 145, 6, 136], [5, 250, 6, 170], [2, 123, 3, 145, 1, 128], [7, 86, 4, 65, 5, 47], [5, 110, 6, 85, 2, 100], [8, 165, 6, 180], [2, 145, 3, 320, 4, 154], [4, 150, 3, 123, 5, 192], [5, 120, 6, 240, 7, 180], [4, 120, 7, 50], [3, 145, 2, 157], [3, 124, 5, 168], [5, 145, 6, 165, 7, 178], [8, 230, 5, 140], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 8, 150], [2, 150, 3, 150], [3, 180, 4, 220], [5, 40, 7, 50], [6, 150, 8, 170], [4, 245, 3, 257], [6, 224, 5, 268], [5, 145, 6, 165, 7, 178], [7, 150, 8, 150], [2, 150, 3, 150], [3, 180, 4, 220], [5, 40, 7, 50], [6, 150, 8, 170], [3, 345, 2, 357], [3, 224, 5, 268], [5, 145, 6, 165, 7, 178], [8, 230, 5, 340]]
+[experiment_4]   layout_candidate=0 best_Cmax=2173.0
+[experiment_4]   layout_candidate=1 best_Cmax=2105.0
+[experiment_4]   layout_candidate=2 best_Cmax=2080.0
+[experiment_4]   layout_candidate=3 best_Cmax=1988.0
+[experiment_4]   layout_candidate=4 best_Cmax=1870.0
+[experiment_4]   layout_candidate=5 best_Cmax=2244.0
+[experiment_4]   layout_candidate=6 best_Cmax=2182.0
+[experiment_4]   layout_candidate=7 best_Cmax=2022.0
+[experiment_4]   layout_candidate=8 best_Cmax=1885.0
+[experiment_4]   layout_candidate=9 best_Cmax=2215.0
+[experiment_4] Selected static FLP layout: best_Cmax=1870.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 77.4898813207313
+超体积 (HV): 1.2157344
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 97.63205891392161
+超体积 (HV): 1.295136
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 104.78094581780043
+超体积 (HV): 1.2143519999999999
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 33.14392040584796
+超体积 (HV): 1.2637728
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 29
+间距 (SP): 37.60565277232519
+超体积 (HV): 1.140048
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 102.74591178156662
+超体积 (HV): 1.2256704
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 67.15948293208349
+超体积 (HV): 1.1510208
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 101.96500160760257
+超体积 (HV): 1.3864608
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 28
+间距 (SP): 52.13984875506189
+超体积 (HV): 0.9778751999999999
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 106.62344731986812
+超体积 (HV): 1.2109824
+[experiment_4] Running instance: Mk01.txt
+job_num: 10
+machine_num: 6
+job [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10]
+TmachinetimeÏ [[1, 5, 3, 4], [5, 3, 3, 5, 2, 1], [3, 4, 6, 2], [6, 5, 2, 6, 1, 1], [3, 1], [6, 6, 3, 6, 4, 3], [2, 6], [3, 1], [1, 2], [2, 6, 4, 6], [6, 5, 2, 6, 1, 1], [2, 6], [3, 4, 6, 2], [6, 5, 2, 6, 1, 1], [3, 4, 2, 6, 6, 6], [1, 1, 5, 5], [6, 5, 2, 6, 1, 1], [2, 6], [3, 1], [5, 3, 3, 5, 2, 1], [3, 4, 6, 2], [5, 3, 3, 5, 2, 1], [6, 5, 2, 6, 1, 1], [2, 6], [1, 5, 3, 4], [2, 6, 4, 6], [3, 4, 2, 6, 6, 6], [3, 4, 6, 2], [1, 2], [3, 4, 2, 6, 6, 6], [2, 6], [6, 5, 2, 6, 1, 1], [1, 3, 4, 2], [6, 1], [1, 3, 4, 2], [3, 4, 2, 6, 6, 6], [2, 6, 5, 1, 1, 6], [3, 1], [3, 4, 6, 2], [3, 4, 2, 6, 6, 6], [6, 5, 2, 6, 1, 1], [2, 6], [2, 6, 4, 6], [6, 1], [1, 1, 5, 5], [6, 6, 3, 6, 4, 3], [1, 2], [3, 4, 2, 6, 6, 6], [2, 6, 4, 6], [3, 4, 6, 2], [3, 4, 2, 6, 6, 6], [5, 3, 3, 5, 2, 1], [6, 1], [2, 6, 4, 6], [1, 3, 4, 2]]
+[experiment_4]   layout_candidate=0 best_Cmax=318.0
+[experiment_4]   layout_candidate=1 best_Cmax=361.0
+[experiment_4]   layout_candidate=2 best_Cmax=394.0
+[experiment_4]   layout_candidate=3 best_Cmax=418.0
+[experiment_4]   layout_candidate=4 best_Cmax=315.0
+[experiment_4]   layout_candidate=5 best_Cmax=357.0
+[experiment_4]   layout_candidate=6 best_Cmax=308.0
+[experiment_4]   layout_candidate=7 best_Cmax=367.0
+[experiment_4]   layout_candidate=8 best_Cmax=332.0
+[experiment_4]   layout_candidate=9 best_Cmax=360.0
+[experiment_4] Selected static FLP layout: best_Cmax=308.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 4.326012678477407
+超体积 (HV): 0.8745408
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 2.835400373085161
+超体积 (HV): 0.6295104
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 12.309679667131594
+超体积 (HV): 1.240704
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 8.342376827776276
+超体积 (HV): 0.8271936
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 4.280390458985144
+超体积 (HV): 0.9582624
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 17.252692292136256
+超体积 (HV): 1.2124512
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 3.514240280672144
+超体积 (HV): 1.0576223999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 6.635962597530614
+超体积 (HV): 0.9605087999999999
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 4.442025779195873
+超体积 (HV): 1.03464
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 2.8366120553810648
+超体积 (HV): 0.6252768
+[experiment_4] Running instance: Mk02.txt
+job_num: 10
+machine_num: 6
+job [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10]
+TmachinetimeÏ [[3, 3, 4, 5, 1, 3, 6, 6, 2, 2, 5, 3], [6, 5, 3, 4], [1, 1, 5, 6, 3, 3, 4, 3, 2, 6, 6, 5], [2, 6], [6, 3, 5, 6], [3, 2, 2, 1, 5, 4], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [6, 3, 5, 6], [5, 2], [2, 4, 3, 3], [3, 2, 2, 1, 5, 4], [3, 3, 4, 5, 1, 3, 6, 6, 2, 2, 5, 3], [1, 1, 5, 6, 3, 3, 4, 3, 2, 6, 6, 5], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [3, 2, 2, 1, 5, 4], [3, 5, 1, 4, 2, 3, 6, 3, 5, 2], [4, 1, 1, 5, 2, 4, 5, 5, 3, 3, 6, 3], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [3, 5, 1, 4, 2, 3, 6, 3, 5, 2], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [2, 6], [1, 1, 5, 6, 3, 3, 4, 3, 2, 6, 6, 5], [1, 4, 4, 5, 2, 3, 6, 3, 5, 4], [4, 1, 1, 5, 2, 4, 5, 5, 3, 3, 6, 3], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [1, 4, 4, 5, 2, 3, 6, 3, 5, 4], [4, 3], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [2, 4, 3, 3], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [6, 5, 3, 4], [3, 5, 1, 4, 2, 3, 6, 3, 5, 2], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [2, 6], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [4, 1, 1, 5, 2, 4, 5, 5, 3, 3, 6, 3], [5, 2], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [3, 3, 4, 5, 1, 3, 6, 6, 2, 2, 5, 3], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [2, 4, 3, 3], [3, 5, 1, 4, 2, 3, 6, 3, 5, 2], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [1, 4, 4, 5, 2, 3, 6, 3, 5, 4], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [2, 6], [6, 5, 3, 4], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2], [1, 4, 4, 5, 2, 3, 6, 3, 5, 4], [2, 4, 3, 3], [4, 3], [5, 3, 4, 6, 2, 4, 6, 6, 3, 6, 1, 2], [6, 3, 1, 4, 4, 6, 3, 6, 5, 3], [4, 1, 1, 5, 2, 4, 5, 5, 3, 3, 6, 3], [6, 3, 5, 6], [6, 1, 5, 6, 1, 3, 2, 4, 4, 2]]
+[experiment_4]   layout_candidate=0 best_Cmax=339.0
+[experiment_4]   layout_candidate=1 best_Cmax=366.0
+[experiment_4]   layout_candidate=2 best_Cmax=380.0
+[experiment_4]   layout_candidate=3 best_Cmax=398.0
+[experiment_4]   layout_candidate=4 best_Cmax=312.0
+[experiment_4]   layout_candidate=5 best_Cmax=438.0
+[experiment_4]   layout_candidate=6 best_Cmax=413.0
+[experiment_4]   layout_candidate=7 best_Cmax=344.0
+[experiment_4]   layout_candidate=8 best_Cmax=373.0
+[experiment_4]   layout_candidate=9 best_Cmax=349.0
+[experiment_4] Selected static FLP layout: best_Cmax=312.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 6.286997408131712
+超体积 (HV): 0.7776
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 23.5214350810884
+超体积 (HV): 1.3397184
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 3
+间距 (SP): 5.168130921534851
+超体积 (HV): 0.4374432
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 19.81251979846317
+超体积 (HV): 1.3303872
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 8.838804401022884
+超体积 (HV): 1.0922688
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 5.357938584877733
+超体积 (HV): 1.044144
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 24.389759449957914
+超体积 (HV): 0.9623231999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 6.721869819764032
+超体积 (HV): 0.8511264
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 8.913973247637148
+超体积 (HV): 1.2344832000000001
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 5
+间距 (SP): 7.522195273155386
+超体积 (HV): 0.5311008
+[experiment_4] Running instance: Mk03.txt
+job_num: 15
+machine_num: 8
+job [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+TmachinetimeÏ [[7, 15, 8, 11, 4, 5, 5, 19], [3, 18, 4, 5], [8, 18, 7, 3, 6, 11, 3, 16], [5, 7, 2, 1, 7, 2, 3, 19], [5, 6, 6, 3], [4, 5, 5, 2, 8, 18], [5, 2], [1, 17], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [7, 15, 6, 2, 8, 19], [8, 18, 7, 3, 6, 11, 3, 16], [1, 17], [2, 1, 4, 13], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [6, 15, 7, 13], [7, 15, 8, 11, 4, 5, 5, 19], [5, 7, 2, 1, 7, 2, 3, 19], [4, 11, 1, 7, 6, 13, 8, 3], [7, 15, 6, 2, 8, 19], [3, 3, 5, 5], [5, 7, 2, 1, 7, 2, 3, 19], [3, 18, 4, 5], [5, 6, 6, 3], [4, 11, 1, 7, 6, 13, 8, 3], [7, 15, 6, 2, 8, 19], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [4, 5, 5, 2, 8, 18], [1, 17], [2, 1, 4, 13], [3, 18, 4, 5], [3, 3, 5, 5], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [4, 11, 1, 7, 6, 13, 8, 3], [6, 15, 7, 13], [5, 7, 2, 1, 7, 2, 3, 19], [5, 2], [8, 18, 7, 3, 6, 11, 3, 16], [1, 17], [5, 6, 6, 3], [6, 15, 7, 13], [7, 15, 6, 2, 8, 19], [5, 2], [7, 15, 8, 11, 4, 5, 5, 19], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [5, 7, 2, 1, 7, 2, 3, 19], [4, 5, 5, 2, 8, 18], [5, 6, 6, 3], [3, 3, 5, 5], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [2, 1, 4, 13], [6, 15, 7, 13], [3, 18, 4, 5], [8, 18, 7, 3, 6, 11, 3, 16], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [4, 11, 1, 7, 6, 13, 8, 3], [7, 15, 8, 11, 4, 5, 5, 19], [5, 6, 6, 3], [3, 3, 5, 5], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [4, 11, 1, 7, 6, 13, 8, 3], [2, 1, 4, 13], [1, 17], [6, 15, 7, 13], [5, 7, 2, 1, 7, 2, 3, 19], [5, 2], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [3, 18, 4, 5], [7, 15, 6, 2, 8, 19], [7, 15, 6, 2, 8, 19], [1, 17], [7, 15, 8, 11, 4, 5, 5, 19], [6, 15, 7, 13], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [4, 11, 1, 7, 6, 13, 8, 3], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [2, 1, 4, 13], [3, 18, 4, 5], [3, 3, 5, 5], [1, 17], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [8, 18, 7, 3, 6, 11, 3, 16], [7, 15, 6, 2, 8, 19], [6, 15, 7, 13], [4, 11, 1, 7, 6, 13, 8, 3], [5, 2], [2, 1, 4, 13], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [7, 15, 8, 11, 4, 5, 5, 19], [1, 17], [6, 15, 7, 13], [4, 5, 5, 2, 8, 18], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [4, 11, 1, 7, 6, 13, 8, 3], [3, 18, 4, 5], [5, 6, 6, 3], [7, 15, 6, 2, 8, 19], [8, 18, 7, 3, 6, 11, 3, 16], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [2, 1, 4, 13], [7, 15, 6, 2, 8, 19], [8, 18, 7, 3, 6, 11, 3, 16], [3, 18, 4, 5], [5, 6, 6, 3], [1, 17], [3, 3, 5, 5], [4, 5, 5, 2, 8, 18], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [4, 11, 1, 7, 6, 13, 8, 3], [4, 5, 5, 2, 8, 18], [8, 18, 7, 3, 6, 11, 3, 16], [1, 17], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [7, 15, 6, 2, 8, 19], [5, 2], [3, 3, 5, 5], [7, 15, 8, 11, 4, 5, 5, 19], [2, 1, 4, 13], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [5, 2], [3, 18, 4, 5], [5, 7, 2, 1, 7, 2, 3, 19], [6, 15, 7, 13], [8, 18, 7, 3, 6, 11, 3, 16], [7, 15, 8, 11, 4, 5, 5, 19], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [5, 6, 6, 3], [4, 11, 1, 7, 6, 13, 8, 3], [8, 18, 7, 3, 6, 11, 3, 16], [4, 5, 5, 2, 8, 18], [2, 1, 4, 13], [5, 7, 2, 1, 7, 2, 3, 19], [5, 6, 6, 3], [3, 18, 4, 5], [6, 15, 7, 13], [5, 2], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [1, 17], [5, 10, 2, 10, 1, 12, 8, 5, 3, 14], [5, 6, 6, 3], [6, 15, 7, 13], [7, 15, 8, 11, 4, 5, 5, 19], [8, 18, 7, 3, 6, 11, 3, 16], [1, 17], [4, 11, 1, 9, 2, 18, 6, 18, 3, 13], [4, 5, 5, 2, 8, 18], [3, 18, 4, 5], [5, 7, 2, 1, 7, 2, 3, 19]]
+[experiment_4]   layout_candidate=0 best_Cmax=931.0
+[experiment_4]   layout_candidate=1 best_Cmax=963.0
+[experiment_4]   layout_candidate=2 best_Cmax=920.0
+[experiment_4]   layout_candidate=3 best_Cmax=896.0
+[experiment_4]   layout_candidate=4 best_Cmax=861.0
+[experiment_4]   layout_candidate=5 best_Cmax=885.0
+[experiment_4]   layout_candidate=6 best_Cmax=925.0
+[experiment_4]   layout_candidate=7 best_Cmax=834.0
+[experiment_4]   layout_candidate=8 best_Cmax=829.0
+[experiment_4]   layout_candidate=9 best_Cmax=913.0
+[experiment_4] Selected static FLP layout: best_Cmax=829.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 15.739088678351507
+超体积 (HV): 1.0797408
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 17.31442547095328
+超体积 (HV): 1.0295424
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 22.684884211201243
+超体积 (HV): 1.0269504
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 34.10427482913545
+超体积 (HV): 1.0067328
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 17.4048414762224
+超体积 (HV): 0.9658655999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 15.54483645808331
+超体积 (HV): 1.2697344
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 14.098742807885145
+超体积 (HV): 0.8055936
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 20.430791860892683
+超体积 (HV): 1.0775808
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 7.074911488453754
+超体积 (HV): 1.0965023999999999
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 14.399226923267031
+超体积 (HV): 0.8706528
+[experiment_4] Running instance: Mk04.txt
+job_num: 15
+machine_num: 8
+job [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 14, 14, 14, 15, 15, 15, 15, 15, 15]
+TmachinetimeÏ [[1, 6], [1, 6, 7, 9], [6, 7, 3, 1], [4, 2, 7, 5], [1, 8, 3, 9, 8, 9], [2, 3, 4, 8, 3, 2], [5, 5, 6, 7], [6, 1, 4, 7], [6, 1], [6, 1, 4, 7], [1, 6], [6, 7, 3, 1], [2, 3, 4, 8, 3, 2], [6, 2], [7, 2], [6, 1], [2, 3, 4, 8, 3, 2], [3, 2, 7, 1, 4, 4], [4, 2, 7, 5], [1, 7, 3, 7], [4, 4, 3, 1], [7, 2], [1, 6], [1, 6, 7, 9], [6, 7, 3, 1], [4, 5, 5, 7], [7, 2], [1, 6, 7, 9], [4, 4, 3, 1], [1, 8, 3, 9, 8, 9], [1, 7, 3, 7], [2, 3, 4, 8, 3, 2], [4, 5, 5, 7], [6, 2], [4, 4, 3, 1], [3, 2, 7, 1, 4, 4], [6, 1, 4, 7], [4, 5, 5, 7], [1, 8, 3, 9, 8, 9], [1, 7, 3, 7], [6, 1], [1, 6, 7, 9], [5, 5, 6, 7], [1, 7, 3, 7], [6, 1, 4, 7], [6, 2], [6, 7, 3, 1], [4, 5, 5, 7], [5, 5, 6, 7], [2, 3, 4, 8, 3, 2], [6, 2], [6, 1], [1, 6, 7, 9], [1, 6], [1, 6, 7, 9], [4, 4, 3, 1], [1, 8, 3, 9, 8, 9], [4, 2, 7, 5], [6, 1, 4, 7], [7, 2], [1, 7, 3, 7], [2, 3, 4, 8, 3, 2], [5, 5, 6, 7], [1, 6], [7, 2], [4, 5, 5, 7], [1, 6, 7, 9], [1, 8, 3, 9, 8, 9], [1, 6], [2, 3, 4, 8, 3, 2], [4, 2, 7, 5], [4, 2, 7, 5], [6, 1], [1, 6], [1, 7, 3, 7], [1, 8, 3, 9, 8, 9], [7, 2], [6, 2], [6, 7, 3, 1], [6, 1, 4, 7], [5, 5, 6, 7], [5, 5, 6, 7], [6, 1], [4, 2, 7, 5], [4, 5, 5, 7], [7, 2], [1, 8, 3, 9, 8, 9], [2, 3, 4, 8, 3, 2], [3, 2, 7, 1, 4, 4], [1, 6]]
+[experiment_4]   layout_candidate=0 best_Cmax=445.0
+[experiment_4]   layout_candidate=1 best_Cmax=468.0
+[experiment_4]   layout_candidate=2 best_Cmax=451.0
+[experiment_4]   layout_candidate=3 best_Cmax=440.0
+[experiment_4]   layout_candidate=4 best_Cmax=427.0
+[experiment_4]   layout_candidate=5 best_Cmax=446.0
+[experiment_4]   layout_candidate=6 best_Cmax=560.0
+[experiment_4]   layout_candidate=7 best_Cmax=472.0
+[experiment_4]   layout_candidate=8 best_Cmax=456.0
+[experiment_4]   layout_candidate=9 best_Cmax=456.0
+[experiment_4] Selected static FLP layout: best_Cmax=427.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 11.118082094012275
+超体积 (HV): 1.2685248
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 10.083619617340604
+超体积 (HV): 1.240704
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 6.730516649366899
+超体积 (HV): 0.9543744000000001
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 14.058007938403772
+超体积 (HV): 1.2501216
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 7
+间距 (SP): 37.961798539259846
+超体积 (HV): 1.5107903999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 7.727412030743392
+超体积 (HV): 1.1175840000000001
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 5.802413813150553
+超体积 (HV): 1.0495872000000002
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 7.830346402291118
+超体积 (HV): 1.0360224
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 8.95986091655837
+超体积 (HV): 1.4157504
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 7.873160036596908
+超体积 (HV): 1.1505888000000002
+[experiment_4] Running instance: Mk05.txt
+job_num: 15
+machine_num: 4
+job [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15]
+TmachinetimeÏ [[3, 5, 2, 7], [1, 8, 4, 8], [1, 6, 2, 5], [3, 7], [4, 5, 2, 6], [4, 5, 1, 5], [3, 7], [1, 6, 2, 5], [4, 6], [4, 5, 2, 6], [1, 8, 2, 6], [4, 7, 3, 9], [3, 5, 2, 7], [4, 5, 1, 5], [1, 8, 4, 8], [1, 6, 2, 5], [4, 6], [1, 8, 2, 6], [4, 9, 3, 6], [4, 5, 1, 5], [4, 7, 3, 9], [1, 8, 4, 8], [4, 8], [1, 8, 2, 6], [4, 5, 2, 6], [4, 6], [3, 7, 1, 5], [4, 6, 2, 7], [4, 7, 3, 9], [3, 8], [3, 5, 2, 7], [1, 8, 2, 6], [4, 6], [4, 5, 2, 6], [3, 8], [3, 7, 1, 5], [4, 6, 2, 7], [4, 8], [1, 8, 2, 6], [1, 8, 4, 8], [4, 5, 1, 5], [3, 8], [4, 7, 3, 9], [1, 6, 2, 5], [4, 6, 2, 7], [3, 7], [3, 7, 1, 5], [3, 8], [4, 7, 3, 9], [4, 5, 1, 5], [3, 7], [4, 8], [4, 9, 3, 6], [1, 6, 2, 5], [3, 5, 2, 7], [4, 8], [4, 5, 2, 6], [1, 6, 2, 5], [4, 6], [1, 8, 4, 9], [1, 8, 4, 8], [1, 8, 2, 6], [3, 7], [1, 8, 2, 6], [1, 8, 4, 8], [1, 8, 4, 9], [4, 9, 3, 6], [1, 6, 2, 5], [3, 8], [3, 7], [4, 6], [4, 5, 2, 6], [1, 8, 2, 6], [1, 8, 4, 8], [1, 6, 2, 5], [3, 7], [4, 6], [3, 8], [4, 9, 3, 6], [4, 8], [3, 7], [4, 7, 3, 9], [1, 6, 2, 5], [3, 8], [1, 8, 4, 8], [4, 8], [4, 9, 3, 6], [1, 8, 4, 8], [4, 6, 2, 7], [4, 6, 2, 7], [1, 8, 2, 6], [3, 7, 1, 5], [1, 6, 2, 5], [3, 7, 1, 5], [1, 8, 4, 8], [1, 8, 2, 6], [4, 5, 1, 5], [4, 6, 2, 7], [4, 6], [3, 8], [1, 8, 4, 9], [4, 9, 3, 6], [3, 7], [4, 5, 2, 6], [1, 8, 2, 6], [1, 6, 2, 5]]
+[experiment_4]   layout_candidate=0 best_Cmax=1009.0
+[experiment_4]   layout_candidate=1 best_Cmax=898.0
+[experiment_4]   layout_candidate=2 best_Cmax=1127.0
+[experiment_4]   layout_candidate=3 best_Cmax=954.0
+[experiment_4]   layout_candidate=4 best_Cmax=1025.0
+[experiment_4]   layout_candidate=5 best_Cmax=799.0
+[experiment_4]   layout_candidate=6 best_Cmax=934.0
+[experiment_4]   layout_candidate=7 best_Cmax=1061.0
+[experiment_4]   layout_candidate=8 best_Cmax=860.0
+[experiment_4]   layout_candidate=9 best_Cmax=975.0
+[experiment_4] Selected static FLP layout: best_Cmax=799.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 3.3557348349417335
+超体积 (HV): 0.738288
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 21.541975539352755
+超体积 (HV): 1.0874304
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 37.11368361805617
+超体积 (HV): 0.4279392
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 9.248528789393207
+超体积 (HV): 0.6738336
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 6
+间距 (SP): 6.091484088773314
+超体积 (HV): 1.117152
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 12.098778158114815
+超体积 (HV): 0.9893664
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 10.226221818809956
+超体积 (HV): 0.9992160000000001
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 6.621116748633364
+超体积 (HV): 0.9777024
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 4.7356548731951875
+超体积 (HV): 0.957744
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 7.286693452031016
+超体积 (HV): 0.7021727999999999
+[experiment_4] Running instance: Mk06.txt
+job_num: 10
+machine_num: 15
+job [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+TmachinetimeÏ [[2, 8, 6, 3, 7, 2, 9, 5], [9, 7, 1, 2], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [1, 1, 8, 2], [7, 5, 3, 8, 5, 8], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [5, 6, 1, 1, 6, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [10, 6, 1, 2], [7, 9, 5, 6], [4, 8, 7, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [10, 2, 8, 9, 4, 5], [7, 5, 3, 7, 9, 3], [9, 4, 5, 8, 1, 1], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [5, 6, 1, 1, 6, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [4, 8, 7, 2], [10, 6, 1, 2], [10, 2, 8, 9, 4, 5], [7, 9, 5, 6], [7, 5, 3, 7, 9, 3], [7, 5, 3, 8, 5, 8], [9, 4, 5, 8, 1, 1], [9, 7, 1, 2], [1, 1, 8, 2], [2, 8, 6, 3, 7, 2, 9, 5], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [1, 1, 8, 2], [7, 9, 5, 6], [10, 6, 1, 2], [4, 8, 7, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [9, 4, 5, 8, 1, 1], [9, 7, 1, 2], [7, 5, 3, 7, 9, 3], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [2, 8, 6, 3, 7, 2, 9, 5], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [10, 2, 8, 9, 4, 5], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [5, 6, 1, 1, 6, 2], [7, 5, 3, 8, 5, 8], [5, 6, 1, 1, 6, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [4, 8, 7, 2], [10, 6, 1, 2], [7, 5, 3, 8, 5, 8], [9, 7, 1, 2], [7, 5, 3, 7, 9, 3], [9, 4, 5, 8, 1, 1], [2, 8, 6, 3, 7, 2, 9, 5], [1, 1, 8, 2], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [7, 9, 5, 6], [10, 2, 8, 9, 4, 5], [10, 2, 8, 9, 4, 5], [1, 1, 8, 2], [9, 4, 5, 8, 1, 1], [9, 7, 1, 2], [7, 5, 3, 8, 5, 8], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [5, 6, 1, 1, 6, 2], [7, 5, 3, 7, 9, 3], [2, 8, 6, 3, 7, 2, 9, 5], [10, 6, 1, 2], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [7, 9, 5, 6], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [4, 8, 7, 2], [7, 5, 3, 8, 5, 8], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [7, 9, 5, 6], [5, 6, 1, 1, 6, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [4, 8, 7, 2], [9, 7, 1, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [2, 8, 6, 3, 7, 2, 9, 5], [1, 1, 8, 2], [7, 5, 3, 7, 9, 3], [10, 6, 1, 2], [9, 4, 5, 8, 1, 1], [10, 2, 8, 9, 4, 5], [5, 6, 1, 1, 6, 2], [10, 2, 8, 9, 4, 5], [7, 5, 3, 8, 5, 8], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [1, 1, 8, 2], [9, 7, 1, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [7, 5, 3, 7, 9, 3], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [9, 4, 5, 8, 1, 1], [10, 6, 1, 2], [2, 8, 6, 3, 7, 2, 9, 5], [7, 9, 5, 6], [4, 8, 7, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [7, 5, 3, 7, 9, 3], [7, 5, 3, 8, 5, 8], [1, 1, 8, 2], [5, 6, 1, 1, 6, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [10, 2, 8, 9, 4, 5], [9, 4, 5, 8, 1, 1], [9, 7, 1, 2], [2, 8, 6, 3, 7, 2, 9, 5], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [4, 8, 7, 2], [10, 6, 1, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [7, 9, 5, 6], [2, 8, 6, 3, 7, 2, 9, 5], [9, 4, 5, 8, 1, 1], [7, 5, 3, 8, 5, 8], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [4, 8, 7, 2], [9, 7, 1, 2], [10, 2, 8, 9, 4, 5], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [10, 6, 1, 2], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [7, 5, 3, 7, 9, 3], [7, 9, 5, 6], [1, 1, 8, 2], [5, 6, 1, 1, 6, 2], [1, 1, 8, 2], [2, 8, 6, 3, 7, 2, 9, 5], [10, 2, 8, 9, 4, 5], [7, 5, 3, 8, 5, 8], [7, 5, 3, 7, 9, 3], [10, 6, 1, 2], [7, 9, 5, 6], [9, 4, 5, 8, 1, 1], [7, 4, 1, 4, 9, 1, 2, 7, 10, 4], [2, 5, 1, 9, 9, 1, 5, 7, 4, 6], [1, 3, 8, 8, 2, 5, 3, 8, 10, 9], [5, 6, 1, 1, 6, 2], [2, 1, 5, 8, 4, 2, 1, 8, 3, 7], [4, 8, 7, 2], [9, 7, 1, 2]]
+[experiment_4]   layout_candidate=0 best_Cmax=820.0
+[experiment_4]   layout_candidate=1 best_Cmax=898.0
+[experiment_4]   layout_candidate=2 best_Cmax=729.0
+[experiment_4]   layout_candidate=3 best_Cmax=914.0
+[experiment_4]   layout_candidate=4 best_Cmax=772.0
+[experiment_4]   layout_candidate=5 best_Cmax=853.0
+[experiment_4]   layout_candidate=6 best_Cmax=923.0
+[experiment_4]   layout_candidate=7 best_Cmax=913.0
+[experiment_4]   layout_candidate=8 best_Cmax=722.0
+[experiment_4]   layout_candidate=9 best_Cmax=841.0
+[experiment_4] Selected static FLP layout: best_Cmax=722.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 11
+间距 (SP): 12.29272964598946
+超体积 (HV): 1.0742976
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 12
+间距 (SP): 7.746358849015746
+超体积 (HV): 0.9013247999999999
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 16.759286393365223
+超体积 (HV): 0.9323423999999999
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 22.247516238794685
+超体积 (HV): 0.9815904000000001
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 16.65063247609819
+超体积 (HV): 1.1348639999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 22.101848347176247
+超体积 (HV): 1.1886048
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 15.798105639952425
+超体积 (HV): 1.2490847999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 16.664886287080574
+超体积 (HV): 1.0075104
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 17.766224756794717
+超体积 (HV): 1.3079232
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 16
+间距 (SP): 29.186176171255628
+超体积 (HV): 0.9651744
+[experiment_4] Running instance: Mk07.txt
+job_num: 20
+machine_num: 5
+job [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 20, 20, 20, 20, 20]
+TmachinetimeÏ [[2, 4, 1, 15], [3, 18, 1, 15], [2, 4], [4, 18], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [1, 3, 5, 13], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [2, 4, 1, 15], [1, 8, 5, 1, 2, 5], [1, 3, 5, 13, 3, 2], [2, 18, 5, 1, 4, 19, 1, 9, 3, 3], [4, 18], [4, 11, 3, 9], [2, 4], [5, 12, 3, 14, 4, 19], [2, 4, 1, 15], [4, 10, 3, 10, 2, 17, 5, 8], [5, 18, 3, 13, 2, 2, 1, 5], [4, 10, 5, 15, 1, 2, 3, 9, 2, 16], [3, 15, 1, 6], [1, 3, 5, 13, 3, 2], [3, 18, 1, 15], [2, 18, 5, 1, 4, 19, 1, 9, 3, 3], [5, 12, 3, 14, 4, 19], [4, 5], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [3, 18, 1, 15], [1, 15, 5, 7], [2, 7, 1, 17], [2, 4, 1, 15], [4, 5], [1, 15, 5, 7], [2, 4, 1, 15], [1, 3, 5, 13, 3, 2], [4, 6, 2, 17, 3, 15, 5, 7], [4, 6, 2, 17, 3, 15, 5, 7], [3, 18, 1, 2, 4, 15], [2, 14, 4, 14, 3, 19, 5, 15], [2, 4], [2, 7, 1, 17], [2, 18, 5, 1, 4, 19, 1, 9, 3, 3], [4, 6, 2, 17, 3, 15, 5, 7], [1, 8, 5, 1, 2, 5], [2, 14, 4, 14, 3, 19, 5, 15], [1, 17, 5, 15], [1, 15, 5, 7], [4, 10, 3, 10, 2, 17, 5, 8], [3, 15, 1, 6], [4, 5], [3, 16, 5, 17, 4, 10, 2, 10, 1, 7], [4, 18], [1, 8, 5, 1, 2, 5], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [1, 15, 5, 7], [1, 17, 5, 15], [5, 12, 3, 14, 4, 19], [4, 10, 3, 10, 2, 17, 5, 8], [3, 15, 1, 6], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [3, 16, 5, 17, 4, 10, 2, 10, 1, 7], [1, 17, 5, 15], [4, 18], [2, 17, 5, 19, 4, 5, 3, 12], [3, 18, 1, 2, 4, 15], [1, 8, 5, 1, 2, 5], [5, 1, 3, 5], [3, 18, 1, 2, 4, 15], [4, 10, 3, 10, 2, 17, 5, 8], [3, 18, 1, 15], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [5, 1, 3, 5], [5, 12, 3, 14, 4, 19], [3, 16, 5, 17, 4, 10, 2, 10, 1, 7], [1, 17, 5, 15], [4, 10, 5, 15, 1, 2, 3, 9, 2, 16], [4, 11, 3, 9], [2, 4], [1, 15, 5, 7], [4, 5], [3, 8, 5, 2, 4, 5, 1, 7, 2, 7], [2, 14, 4, 14, 3, 19, 5, 15], [3, 18, 1, 2, 4, 15], [3, 15, 1, 6], [2, 18, 5, 1, 4, 19, 1, 9, 3, 3], [2, 4], [1, 8, 5, 1, 2, 5], [5, 1, 3, 5], [3, 18, 1, 15], [1, 15, 5, 7], [1, 3, 5, 13, 3, 2], [4, 6, 2, 17, 3, 15, 5, 7], [5, 18, 3, 13, 2, 2, 1, 5], [4, 18], [1, 3, 5, 13], [4, 5], [2, 4, 1, 15], [4, 18], [1, 15, 5, 7], [4, 10, 5, 15, 1, 2, 3, 9, 2, 16]]
+[experiment_4]   layout_candidate=0 best_Cmax=966.0
+[experiment_4]   layout_candidate=1 best_Cmax=935.0
+[experiment_4]   layout_candidate=2 best_Cmax=852.0
+[experiment_4]   layout_candidate=3 best_Cmax=957.0
+[experiment_4]   layout_candidate=4 best_Cmax=956.0
+[experiment_4]   layout_candidate=5 best_Cmax=931.0
+[experiment_4]   layout_candidate=6 best_Cmax=862.0
+[experiment_4]   layout_candidate=7 best_Cmax=933.0
+[experiment_4]   layout_candidate=8 best_Cmax=920.0
+[experiment_4]   layout_candidate=9 best_Cmax=873.0
+[experiment_4] Selected static FLP layout: best_Cmax=852.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 7.150032295580659
+超体积 (HV): 1.0719648
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 24.394152208803256
+超体积 (HV): 1.043712
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 9
+间距 (SP): 9.75373444119403
+超体积 (HV): 0.6597504
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 10
+间距 (SP): 29.233414481726978
+超体积 (HV): 1.2638592000000002
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 14
+间距 (SP): 11.082427738906585
+超体积 (HV): 0.9144576
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 13
+间距 (SP): 20.770021751866782
+超体积 (HV): 1.2040704
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 15
+间距 (SP): 17.11051200794931
+超体积 (HV): 0.9059904
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 23.18724800750729
+超体积 (HV): 0.9612
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 8
+间距 (SP): 38.10405863621714
+超体积 (HV): 1.3238208
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 16.052937723456118
+超体积 (HV): 1.1738304
+[experiment_4] Running instance: Mk08.txt
+job_num: 20
+machine_num: 10
+job [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+TmachinetimeÏ [[7, 18, 4, 5], [5, 7, 7, 7], [3, 19], [7, 14], [4, 5, 10, 12], [1, 10], [10, 18], [7, 10, 8, 19], [3, 11, 8, 9], [3, 5, 8, 12], [2, 5], [7, 18, 4, 5], [3, 5, 8, 12], [1, 10], [10, 19], [3, 15, 4, 19], [7, 14], [5, 9], [5, 14, 9, 5], [1, 19], [7, 10, 8, 19], [1, 16], [5, 14, 9, 5], [1, 19], [1, 10], [3, 19], [7, 18, 4, 5], [4, 5, 10, 12], [3, 5, 8, 12], [10, 10], [5, 9], [1, 7], [7, 10, 8, 19], [1, 10], [10, 19], [10, 18], [10, 10], [5, 7, 7, 7], [7, 14], [1, 10], [10, 18], [3, 15, 7, 13], [10, 14, 5, 7], [3, 11, 8, 9], [9, 11], [5, 9], [5, 9], [5, 14, 9, 5], [7, 18, 4, 5], [3, 11, 8, 9], [1, 10], [9, 11], [1, 7], [7, 14], [4, 5, 10, 12], [3, 15, 4, 19], [8, 18], [10, 19], [3, 15, 7, 13], [3, 19], [5, 9], [10, 19], [3, 5, 8, 12], [7, 18, 4, 5], [8, 14, 10, 9], [4, 5, 10, 12], [10, 18], [1, 7], [1, 10], [10, 18], [1, 7], [5, 9], [8, 14, 10, 9], [7, 10, 8, 19], [3, 15, 4, 19], [10, 14, 5, 7], [8, 18], [10, 19], [1, 19], [1, 10], [1, 10], [7, 14], [1, 10], [3, 15, 4, 19], [5, 14, 9, 5], [7, 18, 4, 5], [3, 19], [1, 19], [4, 5, 10, 12], [5, 9], [10, 19], [7, 10, 8, 19], [8, 14, 10, 9], [1, 19], [10, 19], [10, 14, 5, 7], [2, 5], [4, 5, 10, 12], [5, 7, 7, 7], [1, 16], [1, 7], [9, 11], [3, 19], [1, 10], [10, 18], [10, 19], [10, 14, 5, 7], [8, 18], [3, 11, 8, 9], [1, 7], [1, 10], [5, 14, 9, 5], [3, 15, 4, 19], [10, 18], [3, 19], [1, 19], [5, 14, 9, 5], [1, 10], [8, 18], [3, 15, 4, 19], [7, 10, 8, 19], [3, 5, 8, 12], [3, 11, 8, 9], [8, 14, 10, 9], [10, 10], [9, 11], [3, 19], [10, 19], [3, 11, 8, 9], [5, 7, 7, 7], [1, 16], [7, 14], [7, 18, 4, 5], [4, 5, 10, 12], [1, 10], [8, 18], [5, 14, 9, 5], [10, 14, 5, 7], [10, 19], [7, 10, 8, 19], [3, 15, 4, 19], [1, 19], [8, 18], [8, 14, 10, 9], [3, 11, 8, 9], [10, 18], [5, 14, 9, 5], [2, 5], [1, 10], [5, 7, 7, 7], [1, 10], [9, 11], [7, 14], [3, 15, 7, 13], [8, 14, 10, 9], [1, 16], [3, 5, 8, 12], [5, 14, 9, 5], [2, 5], [5, 14, 9, 5], [5, 7, 7, 7], [7, 14], [10, 10], [7, 10, 8, 19], [3, 15, 4, 19], [7, 18, 4, 5], [1, 7], [3, 11, 8, 9], [1, 19], [8, 18], [2, 5], [7, 10, 8, 19], [10, 10], [9, 11], [8, 18], [10, 14, 5, 7], [5, 14, 9, 5], [1, 10], [1, 19], [3, 15, 7, 13], [8, 14, 10, 9], [10, 10], [5, 14, 9, 5], [5, 9], [10, 19], [1, 10], [3, 5, 8, 12], [2, 5], [10, 14, 5, 7], [1, 10], [8, 14, 10, 9], [3, 15, 7, 13], [1, 16], [7, 14], [3, 15, 7, 13], [2, 5], [10, 19], [3, 19], [8, 18], [1, 7], [5, 9], [7, 14], [7, 18, 4, 5], [1, 10], [5, 14, 9, 5], [7, 10, 8, 19], [2, 5], [3, 11, 8, 9], [9, 11], [4, 5, 10, 12], [10, 18], [7, 18, 4, 5], [8, 14, 10, 9], [3, 5, 8, 12], [10, 19], [10, 18], [10, 10], [7, 14], [9, 11], [3, 15, 7, 13], [2, 5], [8, 14, 10, 9], [3, 5, 8, 12], [5, 9], [1, 16]]
+[experiment_4]   layout_candidate=0 best_Cmax=1534.0
+[experiment_4]   layout_candidate=1 best_Cmax=1322.0
+[experiment_4]   layout_candidate=2 best_Cmax=1425.0
+[experiment_4]   layout_candidate=3 best_Cmax=1683.0
+[experiment_4]   layout_candidate=4 best_Cmax=1528.0
+[experiment_4]   layout_candidate=5 best_Cmax=1699.0
+[experiment_4]   layout_candidate=6 best_Cmax=1519.0
+[experiment_4]   layout_candidate=7 best_Cmax=1479.0
+[experiment_4]   layout_candidate=8 best_Cmax=1423.0
+[experiment_4]   layout_candidate=9 best_Cmax=1513.0
+[experiment_4] Selected static FLP layout: best_Cmax=1322.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 26
+间距 (SP): 22.408191127510158
+超体积 (HV): 1.1673504
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 26.598311134693592
+超体积 (HV): 0.8774784
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 27.193941457644172
+超体积 (HV): 1.0949472
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 25.67395167359558
+超体积 (HV): 1.0747296
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 19.578974062273467
+超体积 (HV): 1.0694592
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 21.284569011895282
+超体积 (HV): 1.0595231999999999
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 40.53572119480994
+超体积 (HV): 1.2686975999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 25
+间距 (SP): 26.722936622633707
+超体积 (HV): 1.0792224000000001
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 19.498000471545158
+超体积 (HV): 1.145664
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 25
+间距 (SP): 62.774220692609084
+超体积 (HV): 1.0967616
+[experiment_4] Running instance: Mk09.txt
+job_num: 20
+machine_num: 10
+job [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+TmachinetimeÏ [[2, 10, 1, 11], [8, 17], [8, 14], [1, 10], [2, 16, 10, 18], [9, 6, 2, 12], [7, 9, 4, 11, 3, 10, 1, 16], [5, 19, 1, 7], [9, 11], [4, 16], [2, 5], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [8, 17], [5, 6, 4, 11], [2, 10, 1, 11], [5, 9, 8, 8], [2, 16, 3, 11], [1, 8, 5, 14, 10, 15, 6, 12], [6, 10, 8, 15, 7, 5, 2, 8], [5, 19, 1, 7], [7, 9, 4, 11, 3, 10, 1, 16], [1, 10], [1, 16, 3, 11, 7, 17, 4, 7], [4, 16], [3, 11, 5, 8, 7, 11, 9, 17], [6, 10, 8, 15, 7, 5, 2, 8], [5, 9, 8, 8], [2, 16, 10, 18], [2, 10, 1, 11], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [4, 16], [5, 19, 1, 7], [1, 10], [5, 6, 4, 11], [2, 16, 3, 11], [3, 14], [1, 8, 5, 14, 10, 15, 6, 12], [5, 19, 1, 7], [4, 11, 8, 16, 9, 15, 1, 6], [8, 14], [4, 16], [8, 17], [1, 16, 3, 11, 7, 17, 4, 7], [10, 6, 8, 13, 5, 5, 2, 8], [3, 14], [7, 9, 4, 11, 3, 10, 1, 16], [1, 10], [8, 17], [4, 16], [5, 9], [10, 6, 8, 13, 5, 5, 2, 8], [1, 16, 3, 11, 7, 17, 4, 7], [2, 16, 10, 18], [6, 10, 8, 15, 7, 5, 2, 8], [8, 14], [5, 6, 4, 11], [2, 5, 7, 13, 10, 10, 5, 11], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [5, 9, 8, 8], [1, 8, 5, 14, 10, 15, 6, 12], [5, 19, 1, 7], [2, 5, 7, 13, 10, 10, 5, 11], [2, 16, 10, 18], [1, 10], [3, 14], [5, 9], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [8, 17], [8, 14], [2, 5], [6, 10, 8, 15, 7, 5, 2, 8], [4, 11, 8, 16, 9, 15, 1, 6], [8, 14], [8, 17], [5, 9, 8, 8], [4, 16], [1, 10], [2, 5, 7, 13, 10, 10, 5, 11], [2, 5], [5, 6, 4, 11], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [4, 11, 8, 16, 9, 15, 1, 6], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [6, 10, 8, 15, 7, 5, 2, 8], [1, 16, 3, 11, 7, 17, 4, 7], [2, 16, 10, 18], [1, 10], [10, 6, 8, 13, 5, 5, 2, 8], [5, 9], [7, 9, 4, 11, 3, 10, 1, 16], [9, 11], [2, 5, 7, 13, 10, 10, 5, 11], [6, 10, 8, 15, 7, 5, 2, 8], [2, 5], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [2, 10, 1, 11], [1, 16, 3, 11, 7, 17, 4, 7], [5, 6, 4, 11], [8, 17], [2, 5], [1, 10], [4, 16], [5, 6, 4, 11], [7, 9, 4, 11, 3, 10, 1, 16], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [9, 11], [9, 6, 2, 12], [2, 10, 1, 11], [5, 9, 8, 8], [4, 16], [4, 11, 8, 16, 9, 15, 1, 6], [3, 14], [2, 5, 7, 13, 10, 10, 5, 11], [9, 11], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [5, 6, 4, 11], [1, 16, 3, 11, 7, 17, 4, 7], [2, 10, 1, 11], [2, 16, 3, 11], [1, 8, 5, 14, 10, 15, 6, 12], [1, 10], [9, 11], [5, 9], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [4, 16], [4, 11, 8, 16, 9, 15, 1, 6], [5, 9, 8, 8], [7, 9, 4, 11, 3, 10, 1, 16], [3, 14], [1, 10], [1, 16, 3, 11, 7, 17, 4, 7], [10, 6, 8, 13, 5, 5, 2, 8], [4, 11, 8, 16, 9, 15, 1, 6], [4, 16], [9, 6, 2, 12], [6, 10, 8, 15, 7, 5, 2, 8], [7, 9, 4, 11, 3, 10, 1, 16], [2, 5], [8, 14], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [5, 6, 4, 11], [2, 16, 10, 18], [2, 5], [3, 14], [9, 6, 2, 12], [5, 9], [2, 5, 7, 13, 10, 10, 5, 11], [1, 16, 3, 11, 7, 17, 4, 7], [2, 10, 1, 11], [8, 17], [5, 19, 1, 7], [1, 10], [7, 9, 4, 11, 3, 10, 1, 16], [3, 11, 5, 8, 7, 11, 9, 17], [1, 10], [2, 16, 10, 18], [2, 10, 1, 11], [6, 10, 8, 15, 7, 5, 2, 8], [4, 11, 8, 16, 9, 15, 1, 6], [4, 16], [1, 16, 3, 11, 7, 17, 4, 7], [7, 9, 4, 11, 3, 10, 1, 16], [2, 16, 3, 11], [1, 10], [4, 11, 8, 16, 9, 15, 1, 6], [2, 5, 7, 13, 10, 10, 5, 11], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [5, 6, 4, 11], [9, 6, 2, 12], [2, 5], [10, 6, 8, 13, 5, 5, 2, 8], [4, 16], [2, 16, 3, 11], [2, 10, 1, 11], [6, 10, 8, 15, 7, 5, 2, 8], [8, 17], [4, 11, 8, 16, 9, 15, 1, 6], [3, 14], [9, 6, 2, 12], [8, 14], [6, 10, 8, 15, 7, 5, 2, 8], [7, 9, 4, 11, 3, 10, 1, 16], [2, 5, 7, 13, 10, 10, 5, 11], [1, 8, 5, 14, 10, 15, 6, 12], [2, 10, 1, 11], [4, 16], [3, 11, 5, 8, 7, 11, 9, 17], [5, 19, 1, 7], [10, 6, 8, 13, 5, 5, 2, 8], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [9, 11], [7, 9, 4, 11, 3, 10, 1, 16], [8, 17], [10, 6, 8, 13, 5, 5, 2, 8], [5, 6, 4, 11], [1, 10], [6, 10, 8, 15, 7, 5, 2, 8], [2, 10, 1, 11], [2, 16, 10, 18], [1, 16, 3, 11, 7, 17, 4, 7], [3, 14], [5, 19, 1, 7], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [7, 9, 9, 9, 4, 6, 8, 14, 6, 16], [5, 6, 4, 11], [10, 6, 8, 13, 5, 5, 2, 8], [3, 14], [3, 11, 5, 8, 7, 11, 9, 17], [9, 11], [2, 10, 1, 11], [2, 5, 7, 13, 10, 10, 5, 11], [8, 14], [1, 8, 5, 14, 10, 15, 6, 12], [3, 14], [2, 10, 1, 11], [7, 9, 4, 11, 3, 10, 1, 16], [2, 16, 10, 18], [2, 16, 3, 11], [4, 11, 8, 16, 9, 15, 1, 6], [1, 16, 3, 11, 7, 17, 4, 7], [2, 5, 7, 13, 10, 10, 5, 11], [10, 6, 8, 13, 5, 5, 2, 8], [5, 9, 8, 8], [2, 5], [6, 10, 8, 15, 7, 5, 2, 8], [5, 9], [1, 16, 3, 11, 7, 17, 4, 7], [2, 5, 7, 13, 10, 10, 5, 11], [6, 10, 8, 15, 7, 5, 2, 8], [3, 14], [5, 6, 4, 11], [4, 11, 8, 16, 9, 15, 1, 6], [5, 9], [1, 10], [8, 17], [9, 6, 2, 12], [2, 8, 1, 19, 8, 13, 6, 14, 10, 18], [2, 16, 3, 11], [2, 16, 10, 18]]
+[experiment_4]   layout_candidate=0 best_Cmax=1647.0
+[experiment_4]   layout_candidate=1 best_Cmax=1724.0
+[experiment_4]   layout_candidate=2 best_Cmax=1492.0
+[experiment_4]   layout_candidate=3 best_Cmax=1541.0
+[experiment_4]   layout_candidate=4 best_Cmax=1699.0
+[experiment_4]   layout_candidate=5 best_Cmax=1587.0
+[experiment_4]   layout_candidate=6 best_Cmax=1612.0
+[experiment_4]   layout_candidate=7 best_Cmax=1714.0
+[experiment_4]   layout_candidate=8 best_Cmax=1371.0
+[experiment_4]   layout_candidate=9 best_Cmax=1646.0
+[experiment_4] Selected static FLP layout: best_Cmax=1371.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 30.721702532540963
+超体积 (HV): 1.0920096
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 25
+间距 (SP): 27.67615389355282
+超体积 (HV): 1.0547712
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 5.163783158521502
+超体积 (HV): 0.9697536
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 18.784691717986558
+超体积 (HV): 1.1476512
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 13.642233470130671
+超体积 (HV): 1.1543904
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 32.93228991397483
+超体积 (HV): 1.2306816
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 23
+间距 (SP): 33.574530538711
+超体积 (HV): 1.3099968
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 22
+间距 (SP): 15.090082127232906
+超体积 (HV): 1.1871360000000002
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 26.319467375028324
+超体积 (HV): 1.042848
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 24.59963792536391
+超体积 (HV): 1.1371968000000001
+[experiment_4] Running instance: Mk10.txt
+job_num: 20
+machine_num: 15
+job [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+TmachinetimeÏ [[6, 5, 2, 5], [7, 11, 6, 11], [2, 5], [8, 10, 3, 18, 4, 10, 9, 7], [7, 9, 1, 7], [1, 8, 7, 14, 9, 12, 4, 7], [4, 13, 8, 8, 2, 6], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [9, 10, 10, 5], [7, 5, 2, 8, 4, 7], [1, 6, 6, 13, 5, 11, 10, 7], [7, 11, 6, 11], [2, 16, 10, 9, 5, 9, 8, 16], [6, 5, 2, 5], [2, 11, 1, 9], [3, 12, 7, 15], [4, 11, 10, 14, 5, 10, 7, 15], [3, 8, 1, 12, 5, 5, 13, 11], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [4, 13, 8, 8, 2, 6], [8, 10, 3, 18, 4, 10, 9, 7], [1, 16, 5, 11, 10, 17, 3, 6], [9, 10, 10, 5], [5, 11, 2, 11], [3, 8, 1, 12, 5, 5, 13, 11], [2, 11, 1, 9], [7, 9, 1, 7], [6, 5, 2, 5], [1, 6, 6, 13, 5, 11, 10, 7], [9, 10, 10, 5], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [8, 10, 3, 18, 4, 10, 9, 7], [2, 16, 10, 9, 5, 9, 8, 16], [3, 12, 7, 15], [2, 5, 9, 19], [4, 11, 10, 14, 5, 10, 7, 15], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [5, 15], [2, 5], [9, 10, 10, 5], [7, 11, 6, 11], [1, 16, 5, 11, 10, 17, 3, 6], [10, 13, 6, 11], [2, 5, 9, 19], [4, 13, 8, 8, 2, 6], [8, 10, 3, 18, 4, 10, 9, 7], [7, 11, 6, 11], [9, 10, 10, 5], [5, 11, 7, 8, 10, 11, 2, 16], [10, 13, 6, 11], [1, 16, 5, 11, 10, 17, 3, 6], [7, 9, 1, 7], [3, 8, 1, 12, 5, 5, 13, 11], [2, 5], [2, 16, 10, 9, 5, 9, 8, 16], [1, 15, 2, 19, 9, 9], [1, 6, 6, 13, 5, 11, 10, 7], [2, 11, 1, 9], [4, 11, 10, 14, 5, 10, 7, 15], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [1, 15, 2, 19, 9, 9], [7, 9, 1, 7], [8, 10, 3, 18, 4, 10, 9, 7], [2, 5, 9, 19], [5, 11, 7, 8, 10, 11, 2, 16], [1, 6, 6, 13, 5, 11, 10, 7], [7, 11, 6, 11], [2, 5], [7, 5, 2, 8, 4, 7], [3, 8, 1, 12, 5, 5, 13, 11], [5, 15], [2, 5], [7, 11, 6, 11], [2, 11, 1, 9], [9, 10, 10, 5], [8, 10, 3, 18, 4, 10, 9, 7], [1, 15, 2, 19, 9, 9], [7, 5, 2, 8, 4, 7], [2, 16, 10, 9, 5, 9, 8, 16], [1, 6, 6, 13, 5, 11, 10, 7], [5, 15], [7, 13, 10, 19, 6, 18, 4, 8], [3, 8, 1, 12, 5, 5, 13, 11], [1, 16, 5, 11, 10, 17, 3, 6], [7, 9, 1, 7], [8, 10, 3, 18, 4, 10, 9, 7], [10, 13, 6, 11], [5, 11, 7, 8, 10, 11, 2, 16], [4, 13, 8, 8, 2, 6], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [1, 15, 2, 19, 9, 9], [3, 8, 1, 12, 5, 5, 13, 11], [7, 5, 2, 8, 4, 7], [7, 13, 10, 19, 6, 18, 4, 8], [1, 6, 6, 13, 5, 11, 10, 7], [6, 5, 2, 5], [1, 16, 5, 11, 10, 17, 3, 6], [2, 16, 10, 9, 5, 9, 8, 16], [7, 11, 6, 11], [7, 5, 2, 8, 4, 7], [8, 10, 3, 18, 4, 10, 9, 7], [9, 10, 10, 5], [2, 16, 10, 9, 5, 9, 8, 16], [4, 13, 8, 8, 2, 6], [7, 13, 10, 19, 6, 18, 4, 8], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [1, 8, 7, 14, 9, 12, 4, 7], [6, 5, 2, 5], [2, 11, 1, 9], [9, 10, 10, 5], [5, 15], [2, 5, 9, 19], [1, 15, 2, 19, 9, 9], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [1, 6, 6, 13, 5, 11, 10, 7], [2, 16, 10, 9, 5, 9, 8, 16], [1, 16, 5, 11, 10, 17, 3, 6], [6, 5, 2, 5], [3, 12, 7, 15], [4, 11, 10, 14, 5, 10, 7, 15], [8, 10, 3, 18, 4, 10, 9, 7], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [5, 11, 7, 8, 10, 11, 2, 16], [7, 13, 10, 19, 6, 18, 4, 8], [9, 10, 10, 5], [5, 15], [2, 11, 1, 9], [4, 13, 8, 8, 2, 6], [2, 5, 9, 19], [8, 10, 3, 18, 4, 10, 9, 7], [1, 16, 5, 11, 10, 17, 3, 6], [10, 13, 6, 11], [5, 15], [9, 10, 10, 5], [1, 8, 7, 14, 9, 12, 4, 7], [3, 8, 1, 12, 5, 5, 13, 11], [4, 13, 8, 8, 2, 6], [7, 5, 2, 8, 4, 7], [2, 5], [1, 6, 6, 13, 5, 11, 10, 7], [2, 16, 10, 9, 5, 9, 8, 16], [7, 9, 1, 7], [7, 5, 2, 8, 4, 7], [2, 5, 9, 19], [1, 8, 7, 14, 9, 12, 4, 7], [5, 11, 7, 8, 10, 11, 2, 16], [1, 15, 2, 19, 9, 9], [1, 16, 5, 11, 10, 17, 3, 6], [6, 5, 2, 5], [7, 11, 6, 11], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [8, 10, 3, 18, 4, 10, 9, 7], [4, 13, 8, 8, 2, 6], [5, 11, 2, 11], [8, 10, 3, 18, 4, 10, 9, 7], [7, 9, 1, 7], [6, 5, 2, 5], [3, 8, 1, 12, 5, 5, 13, 11], [5, 15], [9, 10, 10, 5], [1, 16, 5, 11, 10, 17, 3, 6], [4, 13, 8, 8, 2, 6], [3, 12, 7, 15], [8, 10, 3, 18, 4, 10, 9, 7], [5, 15], [1, 15, 2, 19, 9, 9], [7, 13, 10, 19, 6, 18, 4, 8], [2, 16, 10, 9, 5, 9, 8, 16], [1, 8, 7, 14, 9, 12, 4, 7], [7, 5, 2, 8, 4, 7], [10, 13, 6, 11], [9, 10, 10, 5], [3, 12, 7, 15], [6, 5, 2, 5], [3, 8, 1, 12, 5, 5, 13, 11], [7, 11, 6, 11], [5, 15], [2, 5, 9, 19], [1, 8, 7, 14, 9, 12, 4, 7], [2, 5], [3, 8, 1, 12, 5, 5, 13, 11], [4, 13, 8, 8, 2, 6], [1, 15, 2, 19, 9, 9], [4, 11, 10, 14, 5, 10, 7, 15], [6, 5, 2, 5], [9, 10, 10, 5], [5, 11, 2, 11], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [10, 13, 6, 11], [7, 13, 10, 19, 6, 18, 4, 8], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [4, 13, 8, 8, 2, 6], [7, 11, 6, 11], [10, 13, 6, 11], [2, 16, 10, 9, 5, 9, 8, 16], [8, 10, 3, 18, 4, 10, 9, 7], [3, 8, 1, 12, 5, 5, 13, 11], [6, 5, 2, 5], [7, 9, 1, 7], [1, 16, 5, 11, 10, 17, 3, 6], [2, 5, 9, 19], [3, 8, 1, 19, 9, 13, 10, 19, 2, 16], [7, 13, 10, 19, 6, 18, 4, 8], [1, 6, 6, 13, 5, 11, 10, 7], [2, 16, 10, 9, 5, 9, 8, 16], [10, 13, 6, 11], [2, 5, 9, 19], [5, 11, 2, 11], [2, 16, 10, 9, 3, 12, 4, 11, 5, 15], [6, 5, 2, 5], [1, 15, 2, 19, 9, 9], [2, 5], [4, 11, 10, 14, 5, 10, 7, 15], [2, 5, 9, 19], [6, 5, 2, 5], [4, 13, 8, 8, 2, 6], [7, 9, 1, 7], [3, 12, 7, 15], [5, 15], [1, 16, 5, 11, 10, 17, 3, 6], [1, 15, 2, 19, 9, 9], [10, 13, 6, 11], [2, 11, 1, 9], [7, 5, 2, 8, 4, 7], [3, 8, 1, 12, 5, 5, 13, 11], [5, 11, 7, 8, 10, 11, 2, 16], [1, 16, 5, 11, 10, 17, 3, 6], [1, 15, 2, 19, 9, 9], [3, 8, 1, 12, 5, 5, 13, 11], [2, 5, 9, 19], [2, 16, 10, 9, 5, 9, 8, 16], [5, 15], [5, 11, 7, 8, 10, 11, 2, 16], [8, 10, 3, 18, 4, 10, 9, 7], [7, 11, 6, 11], [1, 8, 7, 14, 9, 12, 4, 7], [7, 13, 10, 19, 6, 18, 4, 8], [3, 12, 7, 15], [7, 9, 1, 7]]
+[experiment_4]   layout_candidate=0 best_Cmax=1335.0
+[experiment_4]   layout_candidate=1 best_Cmax=1280.0
+[experiment_4]   layout_candidate=2 best_Cmax=1137.0
+[experiment_4]   layout_candidate=3 best_Cmax=1347.0
+[experiment_4]   layout_candidate=4 best_Cmax=1352.0
+[experiment_4]   layout_candidate=5 best_Cmax=1386.0
+[experiment_4]   layout_candidate=6 best_Cmax=1404.0
+[experiment_4]   layout_candidate=7 best_Cmax=1414.0
+[experiment_4]   layout_candidate=8 best_Cmax=1374.0
+[experiment_4]   layout_candidate=9 best_Cmax=1347.0
+[experiment_4] Selected static FLP layout: best_Cmax=1137.0
+[experiment_4]   P1 run=1/5
+[experiment_4]   P1 run=2/5
+[experiment_4]   P1 run=3/5
+[experiment_4]   P1 run=4/5
+[experiment_4]   P1 run=5/5
+[experiment_4]   P2 run=1/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 27.759044176700062
+超体积 (HV): 1.0609056
+[experiment_4]   P2 run=2/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 38.10273267676772
+超体积 (HV): 1.3074048
+[experiment_4]   P2 run=3/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 32.16958306017857
+超体积 (HV): 1.1619936
+[experiment_4]   P2 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 17.423891758903803
+超体积 (HV): 0.9149759999999999
+[experiment_4]   P2 run=5/5
+初始化
+非支配解数量 (N): 24
+间距 (SP): 19.834396508619577
+超体积 (HV): 0.9779615999999999
+[experiment_4]   P3 run=1/5
+[experiment_4]   P3 run=2/5
+[experiment_4]   P3 run=3/5
+[experiment_4]   P3 run=4/5
+[experiment_4]   P3 run=5/5
+[experiment_4]   P4 run=1/5
+初始化
+非支配解数量 (N): 19
+间距 (SP): 15.716070870842703
+超体积 (HV): 0.9400320000000001
+[experiment_4]   P4 run=2/5
+初始化
+非支配解数量 (N): 17
+间距 (SP): 67.72739600397028
+超体积 (HV): 1.3106879999999999
+[experiment_4]   P4 run=3/5
+初始化
+非支配解数量 (N): 18
+间距 (SP): 25.571272460430592
+超体积 (HV): 1.0995264
+[experiment_4]   P4 run=4/5
+初始化
+非支配解数量 (N): 20
+间距 (SP): 21.545879221691276
+超体积 (HV): 0.9194688
+[experiment_4]   P4 run=5/5
+初始化
+非支配解数量 (N): 21
+间距 (SP): 31.127823957376524
+超体积 (HV): 1.0544255999999999
+[experiment_4] Main table (same columns as experiment_3): all_results_4.csv
+  Mapping: A1=P1, A2=P2, A3=P3, A4=P4; A5/A6 unused (NaN).
